@@ -3,28 +3,25 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Revivals 2027 — Madras Medical College | Coming Soon</title>
-  <meta name="description" content="Revivals 2027 — The annual inter-collegiate cultural festival of Madras Medical College, Chennai. Relive the magic. Coming soon." />
-  <link rel="icon" type="image/png" href="assets/logo-phoenix-gold.png" />
+  <title>Revivals '27 — Madras Medical College | Coming Soon</title>
+  <meta name="description" content="Feel the anticipation. Hear the roar. Witness the uprising. Revivals '27 — Madras Medical College's annual cultural festival. Coming soon." />
+  <link rel="icon" type="image/png" href="assets/logo-phoenix-red.png" />
 
-  <!-- Editorial Luxury Typography -->
+  <!-- Editorial Poster Typography -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Space+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
 
   <style>
     :root {
-      --bg: #050507;
-      --bg-elevated: #0b0a0e;
-      --surface: rgba(245, 239, 230, 0.032);
-      --border: rgba(245, 239, 230, 0.11);
-      --border-strong: rgba(229, 185, 111, 0.38);
-      --ivory: #f5efe6;
-      --stone: #9e9589;
-      --gold: #e5b96f;
-      --gold-bright: #f8dfa8;
-      --ember: #b83b36;
-      --crimson: #7f1d28;
+      --bg: #070709;
+      --bg-panel: #0e0e11;
+      --ivory: #f2f0ec;
+      --ash: #9e9996;
+      --red: #e31b23;
+      --red-dark: #960f16;
+      --border: rgba(242, 240, 236, 0.12);
+      --border-red: rgba(227, 27, 35, 0.45);
     }
 
     *, *::before, *::after {
@@ -39,7 +36,6 @@
       font-family: 'Space Grotesk', sans-serif;
       overflow-x: hidden;
       -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
     }
 
     body {
@@ -61,37 +57,37 @@
     .lenis.lenis-smooth { scroll-behavior: auto !important; }
     .lenis.lenis-stopped { overflow: hidden; }
 
-    /* ---- Top Glowing Progress Hairline ---- */
+    /* ---- Fixed Top Scroll-Progress Hairline ---- */
     .progress-track {
       position: fixed;
       top: 0; left: 0; right: 0;
-      height: 2px;
+      height: 3px;
       z-index: 999;
-      background: rgba(245, 239, 230, 0.06);
+      background: rgba(242, 240, 236, 0.06);
       pointer-events: none;
     }
     .progress-fill {
       width: 100%; height: 100%;
       transform-origin: left center;
       transform: scaleX(0);
-      background: linear-gradient(90deg, var(--crimson), var(--ember), var(--gold), var(--gold-bright));
-      box-shadow: 0 0 12px rgba(229, 185, 111, 0.65);
+      background: linear-gradient(90deg, var(--red-dark), var(--red), #ff4b52);
+      box-shadow: 0 0 14px rgba(227, 27, 35, 0.75);
       will-change: transform;
     }
 
-    /* ---- Editorial Film Grain Overlay ---- */
+    /* ---- Subtle Film Grain Overlay ---- */
     .grain {
       position: fixed;
       inset: 0;
       z-index: 900;
       pointer-events: none;
-      opacity: 0.038;
-      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.88' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      opacity: 0.04;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
       background-size: 200px 200px;
       mix-blend-mode: overlay;
     }
 
-    /* ---- Subtle Ambient Glow Orbs ---- */
+    /* ---- Ambient Ember Glows ---- */
     .ambient {
       position: fixed;
       inset: 0;
@@ -105,20 +101,15 @@
       filter: blur(130px);
       will-change: transform;
     }
-    .glow-gold {
+    .glow-1 {
       width: 48vw; height: 48vw;
-      top: -18vw; left: 26vw;
-      background: radial-gradient(circle, rgba(229, 185, 111, 0.14), transparent 70%);
+      top: -16vw; right: -10vw;
+      background: radial-gradient(circle, rgba(227, 27, 35, 0.2), transparent 68%);
     }
-    .glow-ember {
-      width: 46vw; height: 46vw;
-      bottom: -16vw; right: -10vw;
-      background: radial-gradient(circle, rgba(184, 59, 54, 0.16), transparent 70%);
-    }
-    .glow-deep {
-      width: 40vw; height: 40vw;
-      top: 40%; left: -14vw;
-      background: radial-gradient(circle, rgba(127, 29, 40, 0.15), transparent 72%);
+    .glow-2 {
+      width: 42vw; height: 42vw;
+      bottom: -14vw; left: -10vw;
+      background: radial-gradient(circle, rgba(150, 15, 22, 0.22), transparent 70%);
     }
 
     /* ---- Custom Magnetic Cursor (Desktop) ---- */
@@ -135,28 +126,29 @@
     .cursor-dot {
       width: 6px; height: 6px;
       border-radius: 50%;
-      background: var(--gold-bright);
+      background: var(--red);
+      box-shadow: 0 0 10px var(--red);
     }
     .cursor-ring {
       width: 36px; height: 36px;
       border-radius: 50%;
-      border: 1px solid rgba(229, 185, 111, 0.48);
+      border: 1px solid rgba(227, 27, 35, 0.55);
       display: flex;
       align-items: center;
       justify-content: center;
       font-size: 0.58rem;
-      font-weight: 600;
+      font-weight: 700;
       letter-spacing: 0.18em;
       text-transform: uppercase;
-      color: var(--bg);
+      color: var(--ivory);
       background: transparent;
-      transition: width 0.32s cubic-bezier(.22,1,.36,1), height 0.32s cubic-bezier(.22,1,.36,1), background 0.3s ease, border-color 0.3s ease, opacity 0.25s ease;
+      transition: width 0.3s cubic-bezier(.22,1,.36,1), height 0.3s cubic-bezier(.22,1,.36,1), background 0.28s ease, border-color 0.28s ease, opacity 0.25s ease;
     }
     .cursor-ring.is-active {
-      width: 82px; height: 82px;
-      background: var(--gold);
-      border-color: var(--gold);
-      box-shadow: 0 0 36px rgba(229, 185, 111, 0.42);
+      width: 84px; height: 84px;
+      background: var(--red);
+      border-color: var(--red);
+      box-shadow: 0 0 34px rgba(227, 27, 35, 0.5);
     }
     .cursor-ring span {
       opacity: 0;
@@ -171,17 +163,17 @@
       .cursor-dot, .cursor-ring { display: none !important; }
     }
 
-    /* ---- Minimal Floating Header ---- */
+    /* ---- Minimal Header ---- */
     .nav {
       position: fixed;
       top: 0; left: 0; right: 0;
       z-index: 100;
-      padding: 1.15rem clamp(1.25rem, 4vw, 3.2rem);
+      padding: 1rem clamp(1.25rem, 4vw, 3.2rem);
       display: flex;
       align-items: center;
       justify-content: space-between;
-      border-bottom: 1px solid rgba(245, 239, 230, 0.05);
-      background: rgba(5, 5, 7, 0.45);
+      border-bottom: 1px solid rgba(242, 240, 236, 0.06);
+      background: rgba(7, 7, 9, 0.6);
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
     }
@@ -196,38 +188,43 @@
       width: 30px;
       height: 30px;
       object-fit: contain;
-      filter: drop-shadow(0 0 10px rgba(229, 185, 111, 0.45));
+      filter: drop-shadow(0 0 10px rgba(227, 27, 35, 0.55));
     }
     .nav-brand span {
       font-family: 'Bebas Neue', sans-serif;
-      font-size: 1.32rem;
-      letter-spacing: 0.12em;
+      font-size: 1.38rem;
+      letter-spacing: 0.1em;
       line-height: 1;
       padding-top: 2px;
+    }
+    .nav-brand em {
+      color: var(--red);
+      font-style: normal;
     }
     .nav-right {
       display: flex;
       align-items: center;
-      gap: 1.5rem;
+      gap: 1.4rem;
       font-size: 0.68rem;
-      letter-spacing: 0.22em;
+      letter-spacing: 0.2em;
       text-transform: uppercase;
-      color: var(--stone);
+      color: var(--ash);
     }
-    .nav-pill {
+    .nav-cta {
       display: inline-flex;
       align-items: center;
       gap: 0.45rem;
-      padding: 0.4rem 0.9rem;
+      padding: 0.42rem 0.95rem;
       border-radius: 999px;
-      border: 1px solid var(--border);
-      color: var(--gold-bright);
+      border: 1px solid var(--border-red);
+      color: var(--ivory);
+      background: rgba(227, 27, 35, 0.12);
       text-decoration: none;
-      transition: border-color 0.3s ease, background 0.3s ease;
+      transition: background 0.25s ease, border-color 0.25s ease;
     }
-    .nav-pill:hover {
-      border-color: var(--gold);
-      background: rgba(229, 185, 111, 0.08);
+    .nav-cta:hover {
+      background: var(--red);
+      border-color: var(--red);
     }
     @media (max-width: 640px) {
       .nav-loc { display: none; }
@@ -239,7 +236,7 @@
     }
 
     /* ============================================================
-       1. MONUMENTAL "COMING SOON" HERO
+       1. HERO — INSPIRED BY OFFICIAL REVIVALS '27 POSTER
     ============================================================ */
     .hero {
       position: relative;
@@ -247,24 +244,22 @@
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      padding: 5.5rem clamp(1.25rem, 4vw, 3.2rem) 2rem;
+      padding: 5.4rem clamp(1.25rem, 5vw, 4rem) 1.8rem;
       overflow: hidden;
     }
-
-    /* Slow-parallax muted cinematic backdrop */
-    .hero-media {
+    .hero-bg {
       position: absolute;
-      inset: -6%;
+      inset: -4%;
       z-index: -2;
       pointer-events: none;
       overflow: hidden;
     }
-    .hero-media img {
+    .hero-bg img {
       width: 100%;
       height: 100%;
       object-fit: cover;
-      opacity: 0.24;
-      filter: sepia(0.35) contrast(1.12) brightness(0.72) saturate(0.85);
+      opacity: 0.16;
+      filter: grayscale(0.85) contrast(1.2) brightness(0.6);
       transform: scale(1.06);
       will-change: transform;
     }
@@ -273,236 +268,263 @@
       inset: 0;
       z-index: -1;
       background:
-        radial-gradient(ellipse 68% 60% at 50% 48%, rgba(5, 5, 7, 0.22) 0%, rgba(5, 5, 7, 0.82) 70%, var(--bg) 100%),
-        linear-gradient(to bottom, rgba(5,5,7,0.72) 0%, transparent 22%, transparent 72%, var(--bg) 100%);
+        radial-gradient(ellipse 65% 65% at 72% 45%, rgba(227, 27, 35, 0.14), transparent 65%),
+        linear-gradient(to right, rgba(7,7,9,0.92) 0%, rgba(7,7,9,0.68) 55%, rgba(7,7,9,0.86) 100%),
+        linear-gradient(to bottom, rgba(7,7,9,0.65) 0%, transparent 25%, transparent 72%, var(--bg) 100%);
     }
 
-    .hero-center {
+    .hero-grid {
       flex: 1;
+      width: 100%;
+      max-width: 1220px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      align-items: center;
+      gap: clamp(2rem, 5vw, 4.5rem);
+      padding: 1rem 0;
+    }
+
+    .hero-left {
       display: flex;
       flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      padding: 1.5rem 0;
+      align-items: flex-start;
     }
 
-    /* Recolored Phoenix emblem inside delicate rotating celestial ring */
-    .emblem-stage {
-      position: relative;
-      width: clamp(118px, 14vw, 168px);
-      height: clamp(118px, 14vw, 168px);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: clamp(1.1rem, 2.5vh, 1.8rem);
-      opacity: 0;
-      transform: scale(0.86);
-    }
-    .emblem-orbit {
-      position: absolute;
-      inset: 0;
-      border-radius: 50%;
-      border: 1px solid rgba(229, 185, 111, 0.22);
-      border-top-color: rgba(248, 223, 168, 0.72);
-      animation: orbitSpin 18s linear infinite;
-    }
-    .emblem-orbit::after {
-      content: "";
-      position: absolute;
-      top: -3px;
-      left: 50%;
-      transform: translateX(-50%);
-      width: 5px;
-      height: 5px;
-      border-radius: 50%;
-      background: var(--gold-bright);
-      box-shadow: 0 0 12px var(--gold);
-    }
-    .emblem-orbit-inner {
-      position: absolute;
-      inset: 12px;
-      border-radius: 50%;
-      border: 1px dashed rgba(245, 239, 230, 0.12);
-      animation: orbitSpin 28s linear infinite reverse;
-    }
-    @keyframes orbitSpin {
-      from { transform: rotate(0deg); }
-      to   { transform: rotate(360deg); }
-    }
-    .emblem-img {
-      width: 68%;
-      height: 68%;
-      object-fit: contain;
-      filter: drop-shadow(0 0 28px rgba(229, 185, 111, 0.42)) drop-shadow(0 0 48px rgba(184, 59, 54, 0.26));
-      animation: emblemFloat 5.5s ease-in-out infinite;
-    }
-    @keyframes emblemFloat {
-      0%, 100% { transform: translateY(0); }
-      50%      { transform: translateY(-5px); }
-    }
-
-    .eyebrow-pill {
+    .eyebrow-row {
       display: inline-flex;
       align-items: center;
-      gap: 0.6rem;
-      padding: 0.42rem 1.15rem;
-      border-radius: 999px;
-      border: 1px solid var(--border-strong);
-      background: rgba(229, 185, 111, 0.06);
-      font-size: 0.66rem;
-      font-weight: 500;
-      letter-spacing: 0.3em;
-      text-transform: uppercase;
-      color: var(--gold-bright);
-      margin-bottom: clamp(0.9rem, 2vh, 1.3rem);
+      gap: 0.7rem;
+      margin-bottom: 1.1rem;
       opacity: 0;
       transform: translateY(14px);
     }
-    .pulse-dot {
+    .coming-stamp {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.36rem 0.9rem;
+      background: var(--red);
+      color: var(--ivory);
+      font-size: 0.66rem;
+      font-weight: 700;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+    }
+    .coming-dot {
       width: 6px; height: 6px;
       border-radius: 50%;
-      background: var(--gold-bright);
-      box-shadow: 0 0 10px var(--gold);
-      animation: softPulse 1.8s ease-in-out infinite;
+      background: var(--ivory);
+      animation: dotPulse 1.5s ease-in-out infinite;
     }
-    @keyframes softPulse {
+    @keyframes dotPulse {
       0%, 100% { opacity: 1; transform: scale(1); }
-      50%      { opacity: 0.35; transform: scale(1.45); }
+      50%      { opacity: 0.35; transform: scale(1.4); }
     }
-
-    .hero-heading {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      line-height: 0.86;
-      overflow: hidden;
-    }
-    .hero-word-mask {
-      overflow: hidden;
-      display: block;
-    }
-    .hero-display {
-      display: inline-block;
-      font-family: 'Bebas Neue', sans-serif;
-      font-size: clamp(4.8rem, 16vw, 12.2rem);
-      letter-spacing: 0.06em;
-      color: var(--ivory);
-      text-shadow: 0 18px 60px rgba(0, 0, 0, 0.65);
-      transform: translateY(108%);
-      opacity: 0;
-    }
-    .hero-year-line {
-      display: inline-flex;
-      align-items: center;
-      gap: 1.2rem;
-      margin-top: 0.15rem;
-      transform: translateY(108%);
-      opacity: 0;
-    }
-    .hero-year-line::before,
-    .hero-year-line::after {
-      content: "";
-      width: clamp(32px, 6vw, 84px);
-      height: 1px;
-      background: linear-gradient(90deg, transparent, var(--gold));
-    }
-    .hero-year-line::after {
-      background: linear-gradient(90deg, var(--gold), transparent);
-    }
-    .hero-year {
-      font-family: 'Cormorant Garamond', serif;
-      font-style: italic;
-      font-weight: 500;
-      font-size: clamp(2.1rem, 5.2vw, 3.8rem);
+    .mmc-kicker {
+      font-size: 0.7rem;
       letter-spacing: 0.22em;
-      color: var(--gold);
+      text-transform: uppercase;
+      color: var(--ash);
     }
 
-    .hero-tagline {
-      margin-top: clamp(0.85rem, 1.8vh, 1.25rem);
-      font-size: clamp(0.7rem, 1.3vw, 0.84rem);
-      letter-spacing: 0.36em;
+    .hero-title-wrap {
+      overflow: hidden;
+      line-height: 0.84;
+    }
+    .hero-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(4.6rem, 11vw, 9.2rem);
+      letter-spacing: 0.03em;
+      color: var(--ivory);
+      display: inline-flex;
+      align-items: flex-end;
+      gap: 0.14em;
+      transform: translateY(110%);
+      opacity: 0;
+    }
+    .hero-title .accent-yr {
+      color: var(--red);
+      font-size: 0.64em;
+      line-height: 0.95;
+      padding-bottom: 0.08em;
+    }
+
+    .hero-manifesto {
+      margin-top: 1.25rem;
+      max-width: 500px;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(1.22rem, 2vw, 1.55rem);
+      line-height: 1.42;
+      color: rgba(242, 240, 236, 0.92);
+      opacity: 0;
+      transform: translateY(16px);
+    }
+    .hero-manifesto strong {
+      color: var(--red);
+      font-weight: 700;
+    }
+    .hero-subline {
+      margin-top: 0.65rem;
+      font-size: 0.78rem;
+      letter-spacing: 0.2em;
       text-transform: uppercase;
-      color: var(--stone);
+      color: var(--ash);
       opacity: 0;
       transform: translateY(14px);
     }
 
-    /* Clean 3-column bottom bar — zero overlap on any screen height */
-    .hero-footer-bar {
+    .hero-actions {
+      margin-top: 1.8rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.85rem;
+      opacity: 0;
+      transform: translateY(16px);
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      padding: 0.88rem 1.7rem;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      text-decoration: none;
+      transition: background 0.28s ease, border-color 0.28s ease, color 0.28s ease;
+      will-change: transform;
+    }
+    .btn-red {
+      background: var(--red);
+      color: var(--ivory);
+      border: 1px solid var(--red);
+      box-shadow: 0 12px 32px rgba(227, 27, 35, 0.34);
+    }
+    .btn-red:hover {
+      background: #ff2730;
+      border-color: #ff2730;
+    }
+    .btn-ghost {
+      background: rgba(242, 240, 236, 0.04);
+      color: var(--ivory);
+      border: 1px solid var(--border);
+    }
+    .btn-ghost:hover {
+      border-color: var(--red);
+      color: #fff;
+    }
+
+    /* Official Revivals '27 Poster Frame */
+    .hero-poster-wrap {
+      display: flex;
+      justify-content: center;
+      perspective: 1200px;
+      opacity: 0;
+      transform: translateY(28px) scale(0.96);
+    }
+    .poster-frame {
+      position: relative;
+      width: min(360px, 78vw);
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid rgba(242, 240, 236, 0.2);
+      background: #111;
+      box-shadow:
+        0 30px 80px rgba(0, 0, 0, 0.72),
+        0 0 60px rgba(227, 27, 35, 0.22);
+      transform-style: preserve-3d;
+      transition: transform 0.25s ease-out, border-color 0.35s ease;
+      will-change: transform;
+    }
+    .poster-frame:hover {
+      border-color: var(--red);
+    }
+    .poster-frame img {
+      display: block;
       width: 100%;
+      height: auto;
+    }
+    .poster-corner {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      padding: 0.25rem 0.6rem;
+      background: rgba(7, 7, 9, 0.82);
+      border: 1px solid rgba(227, 27, 35, 0.55);
+      font-size: 0.58rem;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--ivory);
+    }
+
+    /* Hero Bottom Bar (Zero overlap at any height) */
+    .hero-bar {
+      width: 100%;
+      max-width: 1220px;
+      margin: 0 auto;
       display: grid;
       grid-template-columns: 1fr auto 1fr;
       align-items: center;
       gap: 1rem;
-      padding-top: 1.2rem;
-      border-top: 1px solid rgba(245, 239, 230, 0.08);
-      font-size: 0.68rem;
-      letter-spacing: 0.22em;
+      padding-top: 1rem;
+      border-top: 1px solid rgba(242, 240, 236, 0.1);
+      font-size: 0.66rem;
+      letter-spacing: 0.2em;
       text-transform: uppercase;
-      color: var(--stone);
+      color: var(--ash);
       opacity: 0;
     }
-    .hero-footer-bar .right {
-      text-align: right;
-    }
-    .scroll-btn {
-      display: inline-flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 0.4rem;
-      text-decoration: none;
-      color: var(--gold-bright);
-      will-change: transform;
-    }
-    .scroll-btn-circle {
-      width: 42px;
-      height: 42px;
+    .hero-bar .right { text-align: right; }
+    .scroll-cue {
+      width: 40px; height: 40px;
       border-radius: 50%;
-      border: 1px solid var(--border-strong);
-      display: flex;
+      border: 1px solid var(--border-red);
+      display: inline-flex;
       align-items: center;
       justify-content: center;
-      background: rgba(245, 239, 230, 0.03);
-      transition: background 0.3s ease, border-color 0.3s ease;
+      text-decoration: none;
+      background: rgba(227, 27, 35, 0.08);
+      transition: background 0.25s ease;
     }
-    .scroll-btn:hover .scroll-btn-circle {
-      background: rgba(229, 185, 111, 0.14);
-      border-color: var(--gold-bright);
-    }
-    .chevron {
-      width: 10px;
-      height: 10px;
-      border-right: 1.5px solid var(--gold-bright);
-      border-bottom: 1.5px solid var(--gold-bright);
+    .scroll-cue:hover { background: var(--red); }
+    .chev {
+      width: 9px; height: 9px;
+      border-right: 1.6px solid var(--ivory);
+      border-bottom: 1.6px solid var(--ivory);
       transform: rotate(45deg) translate(-2px, -2px);
-      animation: chevronBob 2s ease-in-out infinite;
+      animation: bob 1.8s ease-in-out infinite;
     }
-    @keyframes chevronBob {
-      0%, 100% { transform: rotate(45deg) translate(-3px, -3px); opacity: 0.5; }
+    @keyframes bob {
+      0%, 100% { transform: rotate(45deg) translate(-3px, -3px); opacity: 0.6; }
       50%      { transform: rotate(45deg) translate(2px, 2px); opacity: 1; }
     }
-    @media (max-width: 640px) {
-      .hero-footer-bar {
+
+    @media (max-width: 900px) {
+      .hero-grid {
         grid-template-columns: 1fr;
-        justify-items: center;
         text-align: center;
-        gap: 0.7rem;
+        gap: 2.2rem;
       }
-      .hero-footer-bar .left,
-      .hero-footer-bar .right { display: none; }
+      .hero-left { align-items: center; }
+      .hero-manifesto { max-width: 560px; }
+      .hero-actions { justify-content: center; }
+      .hero-bar { grid-template-columns: 1fr; justify-items: center; }
+      .hero-bar .left, .hero-bar .right { display: none; }
     }
 
     /* ============================================================
-       2. KINETIC MARQUEE TRANSITION
+       2. KINETIC MARQUEE BAND (SCARLET / OBSIDIAN)
     ============================================================ */
     .marquee-band {
       position: relative;
-      padding: 1.75rem 0;
-      border-top: 1px solid var(--border);
-      border-bottom: 1px solid var(--border);
-      background: rgba(11, 10, 14, 0.75);
+      padding: 1.35rem 0;
+      background: var(--red);
+      border-top: 1px solid rgba(255,255,255,0.12);
+      border-bottom: 1px solid rgba(255,255,255,0.12);
       overflow: hidden;
     }
     .marquee-track {
@@ -513,38 +535,38 @@
     .marquee-set {
       display: flex;
       align-items: center;
-      gap: 2.6rem;
-      padding-right: 2.6rem;
+      gap: 2.2rem;
+      padding-right: 2.2rem;
       white-space: nowrap;
-      font-family: 'Cormorant Garamond', serif;
-      font-size: clamp(1.7rem, 3.8vw, 2.9rem);
-      font-weight: 500;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(1.7rem, 3.6vw, 2.7rem);
+      letter-spacing: 0.1em;
       color: var(--ivory);
     }
     .marquee-set em {
+      font-family: 'Cormorant Garamond', serif;
       font-style: italic;
-      color: var(--gold);
+      font-weight: 600;
+      letter-spacing: 0.04em;
       text-transform: none;
-      letter-spacing: 0.02em;
+      color: #070709;
     }
-    .marquee-set .diamond {
+    .marquee-set .sep {
       font-size: 0.48em;
-      color: var(--ember);
+      opacity: 0.7;
     }
 
     /* ============================================================
-       3. EDITORIAL FILM-STRIP "GLIMPSE OF LAST YEAR"
+       3. FILM-STRIP "GLIMPSE OF LAST YEAR" SHOWCASE
     ============================================================ */
-    .archive-section {
+    .archive {
       position: relative;
       padding: clamp(4.5rem, 8vh, 6rem) 0 3.5rem;
       overflow: hidden;
     }
     .archive-head {
       padding: 0 clamp(1.5rem, 5vw, 4.5rem);
-      margin-bottom: 2.4rem;
+      margin-bottom: 2.3rem;
       display: flex;
       flex-wrap: wrap;
       align-items: flex-end;
@@ -553,46 +575,43 @@
     }
     .kicker {
       font-size: 0.68rem;
-      letter-spacing: 0.3em;
+      font-weight: 600;
+      letter-spacing: 0.28em;
       text-transform: uppercase;
-      color: var(--gold);
-      margin-bottom: 0.5rem;
+      color: var(--red);
+      margin-bottom: 0.45rem;
     }
-    .display-title {
+    .section-h {
       font-family: 'Cormorant Garamond', serif;
-      font-size: clamp(2.4rem, 5.2vw, 4.2rem);
-      font-weight: 500;
+      font-size: clamp(2.4rem, 5vw, 4.1rem);
+      font-weight: 600;
       line-height: 1;
-      color: var(--ivory);
     }
-    .display-title em {
+    .section-h em {
+      color: var(--red);
       font-style: italic;
-      color: var(--gold);
     }
-    .archive-sub {
+    .hint {
       font-size: 0.72rem;
       letter-spacing: 0.2em;
       text-transform: uppercase;
-      color: var(--stone);
+      color: var(--ash);
       display: flex;
       align-items: center;
       gap: 0.6rem;
     }
-    .archive-sub::before {
+    .hint::before {
       content: "";
-      width: 28px;
+      width: 26px;
       height: 1px;
-      background: var(--gold);
+      background: var(--red);
     }
 
-    .film-viewport {
-      width: 100%;
-      overflow: hidden;
-    }
+    .film-viewport { width: 100%; overflow: hidden; }
     .film-track {
       display: flex;
       align-items: flex-start;
-      gap: clamp(1.4rem, 3vw, 2.8rem);
+      gap: clamp(1.4rem, 2.8vw, 2.6rem);
       padding: 0.5rem clamp(1.5rem, 5vw, 4.5rem) 2rem;
       width: max-content;
       will-change: transform;
@@ -602,35 +621,35 @@
       flex: 0 0 auto;
       display: flex;
       flex-direction: column;
-      gap: 0.85rem;
+      gap: 0.75rem;
     }
-    .frame-card.wide .frame-box { width: clamp(310px, 44vw, 590px); height: clamp(230px, 46vh, 390px); }
-    .frame-card.tall .frame-box { width: clamp(230px, 24vw, 330px); height: clamp(290px, 52vh, 430px); }
-    .frame-card.sq   .frame-box { width: clamp(250px, 28vw, 370px); height: clamp(250px, 46vh, 380px); }
+    .frame-card.wide .frame-box { width: clamp(310px, 44vw, 590px); height: clamp(230px, 45vh, 385px); }
+    .frame-card.tall .frame-box { width: clamp(230px, 24vw, 330px); height: clamp(290px, 51vh, 425px); }
+    .frame-card.sq   .frame-box { width: clamp(250px, 28vw, 370px); height: clamp(250px, 45vh, 375px); }
 
     .frame-box {
       position: relative;
       border-radius: 6px;
       overflow: hidden;
       border: 1px solid var(--border);
-      background: #0d0c11;
-      transition: border-color 0.4s ease;
+      background: #101013;
+      transition: border-color 0.35s ease;
     }
     .frame-card:hover .frame-box {
-      border-color: var(--border-strong);
+      border-color: var(--red);
     }
     .frame-img {
       width: 118%;
       height: 100%;
       margin-left: -9%;
       object-fit: cover;
-      filter: saturate(0.88) contrast(1.04) brightness(0.92);
-      transition: transform 0.75s cubic-bezier(.22,1,.36,1), filter 0.55s ease;
+      filter: grayscale(0.55) contrast(1.08) brightness(0.92);
+      transition: transform 0.75s cubic-bezier(.22,1,.36,1), filter 0.5s ease;
       will-change: transform;
     }
     .frame-card:hover .frame-img {
       transform: scale(1.06);
-      filter: saturate(1.16) contrast(1.06) brightness(1);
+      filter: grayscale(0) contrast(1.05) brightness(1);
     }
     .frame-meta {
       display: flex;
@@ -638,26 +657,27 @@
       justify-content: space-between;
       gap: 1rem;
       padding-top: 0.35rem;
-      border-top: 1px solid rgba(245, 239, 230, 0.1);
+      border-top: 1px solid rgba(242, 240, 236, 0.12);
     }
     .frame-title {
       font-family: 'Cormorant Garamond', serif;
-      font-size: 1.25rem;
-      font-weight: 500;
+      font-size: 1.28rem;
+      font-weight: 600;
       color: var(--ivory);
     }
     .frame-idx {
       font-size: 0.68rem;
+      font-weight: 600;
       letter-spacing: 0.18em;
-      color: var(--gold);
+      color: var(--red);
       font-variant-numeric: tabular-nums;
     }
     .frame-cat {
-      font-size: 0.68rem;
+      font-size: 0.66rem;
       letter-spacing: 0.18em;
       text-transform: uppercase;
-      color: var(--stone);
-      margin-top: -0.5rem;
+      color: var(--ash);
+      margin-top: -0.45rem;
     }
 
     @media (max-width: 900px) {
@@ -669,7 +689,7 @@
       }
       .film-viewport::-webkit-scrollbar { display: none; }
       .frame-card { scroll-snap-align: center; }
-      .frame-img { width: 100%; margin-left: 0; }
+      .frame-img { width: 100%; margin-left: 0; filter: grayscale(0.15) contrast(1.05); }
     }
 
     /* ============================================================
@@ -688,10 +708,9 @@
     .memories-watermark {
       position: absolute;
       width: min(560px, 85vw);
-      opacity: 0.045;
+      opacity: 0.06;
       pointer-events: none;
       z-index: 0;
-      filter: blur(0.5px);
     }
     .memories-wrap {
       position: relative;
@@ -700,29 +719,27 @@
       max-width: 1180px;
       display: flex;
       flex-direction: column;
-      gap: clamp(3rem, 6vh, 4.5rem);
+      gap: clamp(3rem, 6vh, 4.2rem);
     }
-
     .manifesto-copy {
-      max-width: 960px;
+      max-width: 980px;
       font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: clamp(2rem, 4.4vw, 3.65rem);
-      font-weight: 500;
-      line-height: 1.22;
+      font-size: clamp(1.95rem, 4.2vw, 3.45rem);
+      font-weight: 600;
+      line-height: 1.24;
       color: var(--ivory);
     }
     .manifesto-copy .w {
       display: inline-block;
       margin-right: 0.22em;
-      opacity: 0.2;
+      opacity: 0.35;
       will-change: opacity;
     }
-    .manifesto-copy .w.g {
-      color: var(--gold);
+    .manifesto-copy .w.r {
+      color: var(--red);
       font-style: italic;
     }
 
-    /* Architectural hairline stat strip */
     .stats-strip {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
@@ -730,23 +747,23 @@
       border-bottom: 1px solid var(--border);
     }
     .stat-item {
-      padding: clamp(1.5rem, 3vw, 2.4rem) clamp(0.8rem, 2vw, 1.8rem);
+      padding: clamp(1.5rem, 3vw, 2.3rem) clamp(0.8rem, 2vw, 1.8rem);
       border-right: 1px solid var(--border);
     }
     .stat-item:last-child { border-right: none; }
     .stat-num {
       font-family: 'Bebas Neue', sans-serif;
-      font-size: clamp(2.8rem, 5.8vw, 4.6rem);
+      font-size: clamp(2.8rem, 5.6vw, 4.6rem);
       line-height: 1;
       letter-spacing: 0.03em;
-      color: var(--gold-bright);
+      color: var(--red);
       margin-bottom: 0.45rem;
     }
     .stat-lbl {
       font-size: 0.7rem;
       letter-spacing: 0.2em;
       text-transform: uppercase;
-      color: var(--stone);
+      color: var(--ash);
       line-height: 1.45;
     }
     @media (max-width: 760px) {
@@ -772,9 +789,9 @@
       position: relative;
       width: 100%;
       max-width: 820px;
-      padding: clamp(2.8rem, 6vw, 4.8rem) clamp(1.5rem, 5vw, 3.8rem);
-      border-radius: 20px;
-      background: linear-gradient(160deg, rgba(245, 239, 230, 0.05), rgba(245, 239, 230, 0.015));
+      padding: clamp(2.8rem, 6vw, 4.6rem) clamp(1.5rem, 5vw, 3.8rem);
+      border-radius: 18px;
+      background: linear-gradient(160deg, rgba(242, 240, 236, 0.05), rgba(242, 240, 236, 0.015));
       border: 1px solid var(--border);
       backdrop-filter: blur(20px);
       -webkit-backdrop-filter: blur(20px);
@@ -783,80 +800,50 @@
     .invite-card::before {
       content: "";
       position: absolute;
-      inset: -40% -20% auto -20%;
-      height: 75%;
-      background: radial-gradient(ellipse at center, rgba(229, 185, 111, 0.14), transparent 68%);
+      inset: -45% -20% auto -20%;
+      height: 80%;
+      background: radial-gradient(ellipse at center, rgba(227, 27, 35, 0.18), transparent 68%);
       pointer-events: none;
     }
     .invite-logo {
-      width: 76px;
-      height: 76px;
+      width: 80px;
+      height: 80px;
       object-fit: contain;
-      margin-bottom: 1.4rem;
-      filter: drop-shadow(0 0 24px rgba(229, 185, 111, 0.45));
+      margin-bottom: 1.3rem;
+      filter: drop-shadow(0 0 24px rgba(227, 27, 35, 0.5));
     }
-    .invite-heading {
+    .invite-h {
       font-family: 'Cormorant Garamond', serif;
       font-size: clamp(2.4rem, 5.4vw, 4rem);
-      font-weight: 500;
+      font-weight: 600;
       line-height: 1.04;
       margin-bottom: 1rem;
     }
-    .invite-heading em {
+    .invite-h em {
+      color: var(--red);
       font-style: italic;
-      color: var(--gold);
     }
-    .invite-text {
-      max-width: 480px;
+    .invite-copy {
+      max-width: 500px;
       margin: 0 auto 2.2rem;
-      font-size: 0.92rem;
-      line-height: 1.72;
-      color: var(--stone);
+      font-size: 0.94rem;
+      line-height: 1.7;
+      color: var(--ash);
     }
+    .invite-copy strong { color: var(--ivory); }
+
     .cta-row {
       display: flex;
       flex-wrap: wrap;
       justify-content: center;
       gap: 0.9rem;
     }
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.55rem;
-      padding: 0.92rem 1.9rem;
-      border-radius: 999px;
-      font-size: 0.72rem;
-      font-weight: 600;
-      letter-spacing: 0.2em;
-      text-transform: uppercase;
-      text-decoration: none;
-      transition: background 0.3s ease, border-color 0.3s ease, color 0.3s ease;
-      will-change: transform;
-    }
-    .btn-gold {
-      background: linear-gradient(135deg, var(--gold), #cfa053);
-      color: var(--bg);
-      border: 1px solid var(--gold-bright);
-    }
-    .btn-gold:hover {
-      background: linear-gradient(135deg, var(--gold-bright), var(--gold));
-    }
-    .btn-outline {
-      background: transparent;
-      color: var(--ivory);
-      border: 1px solid var(--border);
-    }
-    .btn-outline:hover {
-      border-color: var(--gold);
-      color: var(--gold-bright);
-    }
-
     .legal {
       width: 100%;
       max-width: 1180px;
       margin-top: 3.5rem;
       padding-top: 1.4rem;
-      border-top: 1px solid rgba(245, 239, 230, 0.08);
+      border-top: 1px solid rgba(242, 240, 236, 0.08);
       display: flex;
       flex-wrap: wrap;
       align-items: center;
@@ -865,31 +852,22 @@
       font-size: 0.7rem;
       letter-spacing: 0.16em;
       text-transform: uppercase;
-      color: var(--stone);
+      color: var(--ash);
     }
-    .legal strong {
-      color: var(--ivory);
-      font-weight: 500;
-    }
+    .legal strong { color: var(--ivory); font-weight: 500; }
     @media (max-width: 600px) {
       .legal { justify-content: center; text-align: center; }
     }
   </style>
 </head>
 <body>
-  <!-- Scroll Progress Hairline -->
   <div class="progress-track" aria-hidden="true">
     <div class="progress-fill" id="progressFill"></div>
   </div>
-
-  <!-- Cinematic Film Grain -->
   <div class="grain" aria-hidden="true"></div>
-
-  <!-- Soft Ambient Glows -->
   <div class="ambient" aria-hidden="true">
-    <div class="glow glow-gold" id="glowGold"></div>
-    <div class="glow glow-ember" id="glowEmber"></div>
-    <div class="glow glow-deep" id="glowDeep"></div>
+    <div class="glow glow-1" id="g1"></div>
+    <div class="glow glow-2" id="g2"></div>
   </div>
 
   <!-- Custom Cursor (Desktop) -->
@@ -899,96 +877,110 @@
   <!-- Minimal Header -->
   <header class="nav">
     <a href="#top" class="nav-brand">
-      <img src="assets/logo-phoenix-gold.png" alt="Revivals Phoenix Emblem" />
-      <span>Revivals</span>
+      <img src="assets/logo-phoenix-red.png" alt="Revivals Phoenix Emblem" />
+      <span>Revivals <em>'27</em></span>
     </a>
     <div class="nav-right">
       <span class="nav-loc">Madras Medical College · Chennai</span>
-      <a href="#stay-tuned" class="nav-pill magnetic">Coming Soon</a>
+      <a href="https://www.instagram.com/revivals_27/?utm_source=ig_web_button_share_sheet" target="_blank" rel="noopener noreferrer" class="nav-cta magnetic">@revivals_27 ↗</a>
     </div>
   </header>
 
   <main id="top">
     <!-- ============================================================
-         1. FULL-SCREEN "COMING SOON" HERO
+         1. HERO WITH OFFICIAL REVIVALS '27 POSTER
     ============================================================ -->
     <section class="hero" id="hero">
-      <div class="hero-media" aria-hidden="true">
+      <div class="hero-bg" aria-hidden="true">
         <img src="assets/hero-concert.jpg" alt="" id="heroParallax" />
       </div>
       <div class="hero-scrim" aria-hidden="true"></div>
 
-      <div class="hero-center">
-        <div class="emblem-stage" id="emblemStage">
-          <div class="emblem-orbit"></div>
-          <div class="emblem-orbit-inner"></div>
-          <img src="assets/logo-phoenix-gold.png" alt="Revivals Official Phoenix Crest" class="emblem-img" />
+      <div class="hero-grid">
+        <div class="hero-left">
+          <div class="eyebrow-row" id="hEye">
+            <span class="coming-stamp"><span class="coming-dot"></span> Coming Soon</span>
+            <span class="mmc-kicker">Madras Medical College</span>
+          </div>
+
+          <div class="hero-title-wrap">
+            <h1 class="hero-title" id="hTitle">
+              <span>REVIVALS</span><span class="accent-yr">'27</span>
+            </h1>
+          </div>
+
+          <p class="hero-manifesto" id="hCopy">
+            Feel the anticipation. Hear the roar. Witness the uprising.
+            We’re not here to follow the rhythm. We’re here to set it.
+            <strong>The fire returns. The stage awaits.</strong>
+          </p>
+
+          <p class="hero-subline" id="hSub">Tactus Thesmophoria · Coming Soon</p>
+
+          <div class="hero-actions" id="hAct">
+            <a href="https://www.instagram.com/revivals_27/?utm_source=ig_web_button_share_sheet" target="_blank" rel="noopener noreferrer" class="btn btn-red magnetic">
+              Follow @revivals_27 <span aria-hidden="true">↗</span>
+            </a>
+            <a href="#glimpse" class="btn btn-ghost magnetic">
+              Glimpse of Last Year <span aria-hidden="true">↓</span>
+            </a>
+          </div>
         </div>
 
-        <div class="eyebrow-pill" id="heroBadge">
-          <span class="pulse-dot"></span>
-          <span>Coming Soon · Next Edition</span>
+        <div class="hero-poster-wrap" id="hPoster">
+          <div class="poster-frame" id="posterCard" data-cursor="POSTER">
+            <img src="assets/poster-revivals-27.jpg" alt="Official Revivals '27 Coming Soon Poster — Madras Medical College" />
+          </div>
         </div>
-
-        <h1 class="hero-heading" aria-label="Revivals 2027">
-          <span class="hero-word-mask">
-            <span class="hero-display" id="heroWord">REVIVALS</span>
-          </span>
-          <span class="hero-word-mask">
-            <span class="hero-year-line" id="heroYearLine">
-              <span class="hero-year">2027</span>
-            </span>
-          </span>
-        </h1>
-
-        <p class="hero-tagline" id="heroTag">Tactus Thesmophoria</p>
       </div>
 
-      <div class="hero-footer-bar" id="heroBar">
+      <div class="hero-bar" id="hBar">
         <span class="left">Madras Medical College · Est. 1835</span>
-        <a href="#glimpse" class="scroll-btn magnetic" aria-label="Scroll to Glimpse of Last Year">
-          <span class="scroll-btn-circle"><span class="chevron"></span></span>
+        <a href="#glimpse" class="scroll-cue magnetic" aria-label="Scroll down">
+          <span class="chev"></span>
         </a>
         <span class="right">Dates Revealing Soon</span>
       </div>
     </section>
 
     <!-- ============================================================
-         2. KINETIC MARQUEE BAND
+         2. KINETIC MARQUEE
     ============================================================ -->
     <section class="marquee-band" aria-label="Festival Marquee">
       <div class="marquee-track" id="marqueeTrack">
         <div class="marquee-set">
-          <span>The Legacy Continues</span><span class="diamond">◆</span>
-          <em>Coming Soon</em><span class="diamond">◆</span>
-          <span>Relive The Magic</span><span class="diamond">◆</span>
-          <em>Tactus Thesmophoria</em><span class="diamond">◆</span>
+          <span>The Fire Returns</span><span class="sep">◆</span>
+          <em>Hear the roar</em><span class="sep">◆</span>
+          <span>Witness the Uprising</span><span class="sep">◆</span>
+          <em>Revivals '27</em><span class="sep">◆</span>
+          <span>Coming Soon</span><span class="sep">◆</span>
         </div>
         <div class="marquee-set" aria-hidden="true">
-          <span>The Legacy Continues</span><span class="diamond">◆</span>
-          <em>Coming Soon</em><span class="diamond">◆</span>
-          <span>Relive The Magic</span><span class="diamond">◆</span>
-          <em>Tactus Thesmophoria</em><span class="diamond">◆</span>
+          <span>The Fire Returns</span><span class="sep">◆</span>
+          <em>Hear the roar</em><span class="sep">◆</span>
+          <span>Witness the Uprising</span><span class="sep">◆</span>
+          <em>Revivals '27</em><span class="sep">◆</span>
+          <span>Coming Soon</span><span class="sep">◆</span>
         </div>
       </div>
     </section>
 
     <!-- ============================================================
-         3. EDITORIAL FILM-STRIP "GLIMPSE OF LAST YEAR"
+         3. FILM-STRIP "GLIMPSE OF LAST YEAR"
     ============================================================ -->
-    <section class="archive-section" id="glimpse">
+    <section class="archive" id="glimpse">
       <div class="archive-head">
         <div>
-          <div class="kicker">Archive · Previous Edition</div>
-          <h2 class="display-title">A Glimpse of <em>Last Year</em></h2>
+          <div class="kicker">Archive · Last Edition</div>
+          <h2 class="section-h">A Glimpse of <em>Last Year</em></h2>
         </div>
-        <div class="archive-sub">Scroll to explore</div>
+        <div class="hint">Scroll to explore</div>
       </div>
 
       <div class="film-viewport">
         <div class="film-track" id="filmTrack">
           <article class="frame-card wide" data-cursor="RELIVE">
-            <div class="frame-box"><img src="assets/team-stage.jpg" alt="Revivals organizing team on main stage" class="frame-img" /></div>
+            <div class="frame-box"><img src="assets/team-stage.jpg" alt="Revivals organizing team on stage" class="frame-img" /></div>
             <div class="frame-meta"><span class="frame-title">The Heart Behind Revivals</span><span class="frame-idx">01 / 10</span></div>
             <div class="frame-cat">Main Stage</div>
           </article>
@@ -1000,7 +992,7 @@
           </article>
 
           <article class="frame-card wide" data-cursor="RELIVE">
-            <div class="frame-box"><img src="assets/stage-production.jpg" alt="Stage laser production" class="frame-img" /></div>
+            <div class="frame-box"><img src="assets/stage-production.jpg" alt="Main stage laser production" class="frame-img" /></div>
             <div class="frame-meta"><span class="frame-title">When the Arena Ignites</span><span class="frame-idx">03 / 10</span></div>
             <div class="frame-cat">Production</div>
           </article>
@@ -1030,7 +1022,7 @@
           </article>
 
           <article class="frame-card tall" data-cursor="VIEW">
-            <div class="frame-box"><img src="assets/dramatic-stage.jpg" alt="Dramatic red-lit theatrical scene" class="frame-img" /></div>
+            <div class="frame-box"><img src="assets/dramatic-stage.jpg" alt="Dramatic red-lit theatrical performance" class="frame-img" /></div>
             <div class="frame-meta"><span class="frame-title">Spotlight Stories</span><span class="frame-idx">08 / 10</span></div>
             <div class="frame-cat">Theatre &amp; Drama</div>
           </article>
@@ -1051,15 +1043,15 @@
     </section>
 
     <!-- ============================================================
-         4. PINNED MANIFESTO & ARCHITECTURAL STATS
+         4. PINNED MANIFESTO & STATS
     ============================================================ -->
     <section class="memories" id="memories">
-      <img src="assets/logo-phoenix-gold.png" alt="" class="memories-watermark" aria-hidden="true" />
+      <img src="assets/logo-phoenix-red.png" alt="" class="memories-watermark" aria-hidden="true" />
       <div class="memories-wrap">
         <div>
-          <div class="kicker">The Legacy</div>
+          <div class="kicker">From the Embers of Legacy</div>
           <p class="manifesto-copy" id="manifesto">
-            Where ideas pop, talents rise, and every moment lingers. Three unforgettable days of music, culture, and magic at India's second oldest medical college. Rising once again for 2027.
+            A new force takes flight. Born of fire, fuelled by passion, destined for greatness. Where artistry reigns, dreams take flight, and every moment becomes a masterpiece.
           </p>
         </div>
 
@@ -1089,32 +1081,31 @@
     ============================================================ -->
     <footer class="footer" id="stay-tuned">
       <div class="invite-card">
-        <img src="assets/logo-phoenix-gold.png" alt="Revivals Phoenix Emblem" class="invite-logo" />
-        <div class="kicker">The Next Chapter</div>
-        <h2 class="invite-heading">Stay <em>Tuned</em></h2>
-        <p class="invite-text">
-          Dates, schedules, brochures, and pro-show reveals for <strong>Revivals 2027</strong> are on the way.
+        <img src="assets/logo-phoenix-red.png" alt="Revivals '27 Phoenix Emblem" class="invite-logo" />
+        <div class="kicker">The Stage Awaits</div>
+        <h2 class="invite-h">Witness the <em>Uprising</em></h2>
+        <p class="invite-copy">
+          Dates, schedules, brochures, and pro-show reveals for <strong>Revivals '27</strong> are dropping soon.
           Follow our official Instagram to catch every announcement first.
         </p>
 
         <div class="cta-row">
-          <a href="https://www.instagram.com/revivals25?igsh=dnczaXV4c2l0d2Iy" target="_blank" rel="noopener noreferrer" class="btn btn-gold magnetic">
-            Follow @revivals25 <span aria-hidden="true">↗</span>
+          <a href="https://www.instagram.com/revivals_27/?utm_source=ig_web_button_share_sheet" target="_blank" rel="noopener noreferrer" class="btn btn-red magnetic">
+            Follow @revivals_27 <span aria-hidden="true">↗</span>
           </a>
-          <a href="#top" class="btn btn-outline magnetic">
+          <a href="#top" class="btn btn-ghost magnetic">
             Back to Top <span aria-hidden="true">↑</span>
           </a>
         </div>
       </div>
 
       <div class="legal">
-        <span><strong>Revivals 2027</strong> · Madras Medical College</span>
-        <span><strong>revivals.in</strong> · Full website coming soon</span>
+        <span><strong>Revivals '27</strong> · Madras Medical College</span>
+        <span><strong>revivals.in</strong> · Coming Soon</span>
       </div>
     </footer>
   </main>
 
-  <!-- Lenis + GSAP + ScrollTrigger -->
   <script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.7/gsap.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.7/ScrollTrigger.min.js"></script>
@@ -1122,7 +1113,7 @@
   <script>
     gsap.registerPlugin(ScrollTrigger);
 
-    // ---- Lenis Smooth Scrolling ----
+    // ---- Lenis Smooth Inertia Scrolling ----
     let velocity = 0;
     const lenis = new Lenis({
       duration: 1.15,
@@ -1130,7 +1121,6 @@
       smoothWheel: true,
       touchMultiplier: 1.4
     });
-
     lenis.on('scroll', (e) => {
       ScrollTrigger.update();
       velocity = e.velocity || 0;
@@ -1153,44 +1143,54 @@
 
     // ---- Scroll Progress + Ambient Glow Drift ----
     gsap.to('#progressFill', {
-      scaleX: 1,
-      ease: 'none',
+      scaleX: 1, ease: 'none',
       scrollTrigger: { trigger: document.body, start: 'top top', end: 'bottom bottom', scrub: 0.15 }
     });
-    gsap.to('#glowGold', {
-      yPercent: 26, xPercent: 10, ease: 'none',
+    gsap.to('#g1', {
+      yPercent: 25, xPercent: -12, ease: 'none',
       scrollTrigger: { trigger: document.body, start: 'top top', end: 'bottom bottom', scrub: 1.4 }
     });
-    gsap.to('#glowEmber', {
-      yPercent: -24, xPercent: -14, ease: 'none',
-      scrollTrigger: { trigger: document.body, start: 'top top', end: 'bottom bottom', scrub: 1.4 }
-    });
-    gsap.to('#glowDeep', {
-      yPercent: -18, xPercent: 18, ease: 'none',
+    gsap.to('#g2', {
+      yPercent: -22, xPercent: 14, ease: 'none',
       scrollTrigger: { trigger: document.body, start: 'top top', end: 'bottom bottom', scrub: 1.4 }
     });
 
     // ---- 1. Hero Entrance & Parallax ----
     gsap.timeline({ defaults: { ease: 'power3.out' } })
-      .to('#emblemStage', { opacity: 1, scale: 1, duration: 1.0 })
-      .to('#heroBadge', { opacity: 1, y: 0, duration: 0.65 }, '-=0.65')
-      .to('#heroWord', { y: '0%', opacity: 1, duration: 1.0, ease: 'power4.out' }, '-=0.5')
-      .to('#heroYearLine', { y: '0%', opacity: 1, duration: 0.85, ease: 'power4.out' }, '-=0.65')
-      .to('#heroTag', { opacity: 1, y: 0, duration: 0.65 }, '-=0.55')
-      .to('#heroBar', { opacity: 1, duration: 0.7 }, '-=0.45');
+      .to('#hEye', { opacity: 1, y: 0, duration: 0.6 })
+      .to('#hTitle', { y: '0%', opacity: 1, duration: 0.95, ease: 'power4.out' }, '-=0.35')
+      .to('#hCopy', { opacity: 1, y: 0, duration: 0.65 }, '-=0.5')
+      .to('#hSub', { opacity: 1, y: 0, duration: 0.55 }, '-=0.45')
+      .to('#hAct', { opacity: 1, y: 0, duration: 0.6 }, '-=0.4')
+      .to('#hPoster', { opacity: 1, y: 0, scale: 1, duration: 0.95, ease: 'power3.out' }, '-=0.75')
+      .to('#hBar', { opacity: 1, duration: 0.6 }, '-=0.45');
 
     gsap.to('#heroParallax', {
       yPercent: 18, scale: 1.14, ease: 'none',
       scrollTrigger: { trigger: '#hero', start: 'top top', end: 'bottom top', scrub: true }
     });
 
-    // ---- 2. Kinetic Marquee (Scroll Velocity & Direction) ----
+    // Subtle 3D tilt on Official Poster card
+    const posterCard = document.getElementById('posterCard');
+    if (posterCard && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+      posterCard.addEventListener('mousemove', (e) => {
+        const r = posterCard.getBoundingClientRect();
+        const x = (e.clientX - r.left) / r.width - 0.5;
+        const y = (e.clientY - r.top) / r.height - 0.5;
+        posterCard.style.transform = `rotateY(${x * 10}deg) rotateX(${-y * 10}deg) scale(1.02)`;
+      });
+      posterCard.addEventListener('mouseleave', () => {
+        posterCard.style.transform = 'rotateY(0deg) rotateX(0deg) scale(1)';
+      });
+    }
+
+    // ---- 2. Kinetic Marquee ----
     const mTrack = document.getElementById('marqueeTrack');
     let mx = 0, dir = -1;
     gsap.ticker.add(() => {
       const half = mTrack.scrollWidth / 2;
       if (Math.abs(velocity) > 0.25) dir = velocity > 0 ? -1 : 1;
-      const spd = 0.72 + Math.min(Math.abs(velocity) * 0.26, 7);
+      const spd = 0.8 + Math.min(Math.abs(velocity) * 0.26, 7);
       mx += spd * dir;
       if (mx <= -half) mx += half;
       if (mx > 0) mx -= half;
@@ -1236,11 +1236,11 @@
       });
     });
 
-    // ---- 4. Word-by-Word Manifesto + Once-Only Count-Up Stats ----
+    // ---- 4. Word-by-Word Manifesto + Once-Only Stats ----
     const manEl = document.getElementById('manifesto');
-    const goldWords = new Set(['magic', 'music,', '2027.', 'unforgettable']);
+    const redWords = new Set(['fire,', 'passion,', 'greatness.', 'masterpiece.', 'flight.']);
     manEl.innerHTML = manEl.textContent.trim().split(/\s+/)
-      .map((w) => `<span class="w${goldWords.has(w.toLowerCase()) ? ' g' : ''}">${w}</span>`)
+      .map((w) => `<span class="w${redWords.has(w.toLowerCase()) ? ' r' : ''}">${w}</span>`)
       .join(' ');
     const wEls = manEl.querySelectorAll('.w');
 
@@ -1254,7 +1254,7 @@
         onEnter: () => {
           gsap.to(obj, {
             val: target,
-            duration: 1.4,
+            duration: 1.35,
             ease: 'power2.out',
             onUpdate: () => { el.textContent = Math.round(obj.val); }
           });
@@ -1262,35 +1262,21 @@
       });
     });
 
-    mm.add('(min-width: 901px)', () => {
-      gsap.to(wEls, {
-        opacity: 1,
-        stagger: 0.055,
-        ease: 'none',
-        scrollTrigger: {
-          trigger: '#memories',
-          start: 'top top',
-          end: '+=85%',
-          pin: true,
-          scrub: 0.4
-        }
-      });
-    });
-    mm.add('(max-width: 900px)', () => {
-      gsap.to(wEls, {
-        opacity: 1,
-        stagger: 0.05,
-        ease: 'none',
-        scrollTrigger: {
-          trigger: '#memories',
-          start: 'top 80%',
-          end: 'center center',
-          scrub: 0.4
-        }
-      });
+    ScrollTrigger.create({
+      trigger: '#memories',
+      start: 'top 75%',
+      once: true,
+      onEnter: () => {
+        gsap.to(wEls, {
+          opacity: 1,
+          duration: 0.65,
+          stagger: 0.04,
+          ease: 'power2.out'
+        });
+      }
     });
 
-    // ---- Custom Magnetic Cursor (Desktop Fine Pointer) ----
+    // ---- Custom Magnetic Cursor ----
     if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
       document.body.classList.add('has-cursor');
       const dot = document.getElementById('cDot');
