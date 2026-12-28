@@ -4,31 +4,27 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Revivals 2027 — Madras Medical College | Coming Soon</title>
-  <meta name="description" content="A glimpse of the magic and a teaser for Revivals 2027 — the annual inter-collegiate cultural extravaganza of Madras Medical College, Chennai." />
-  <link rel="icon" type="image/png" href="assets/logo-phoenix-color.png" />
+  <meta name="description" content="Revivals 2027 — The annual inter-collegiate cultural festival of Madras Medical College, Chennai. Relive the magic. Coming soon." />
+  <link rel="icon" type="image/png" href="assets/logo-phoenix-gold.png" />
 
-  <!-- Brand Typography pulled from previous Revivals site -->
+  <!-- Editorial Luxury Typography -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Space+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet" />
 
   <style>
     :root {
-      --bg: #06040a;
-      --bg-deep: #0b0612;
-      --surface: rgba(255, 255, 255, 0.045);
-      --surface-strong: rgba(255, 255, 255, 0.08);
-      --border: rgba(255, 255, 255, 0.12);
-      --border-soft: rgba(255, 255, 255, 0.07);
-      --text: #f7f2ec;
-      --muted: #b6aab9;
-      /* Authentic palette extracted from previous Revivals site */
-      --crimson: #df103b;
-      --magenta: #e20f8b;
-      --rose: #e33e61;
-      --gold: #ffcb05;
-      --teal: #0085a9;
-      --cyan: #00c7ff;
+      --bg: #050507;
+      --bg-elevated: #0b0a0e;
+      --surface: rgba(245, 239, 230, 0.032);
+      --border: rgba(245, 239, 230, 0.11);
+      --border-strong: rgba(229, 185, 111, 0.38);
+      --ivory: #f5efe6;
+      --stone: #9e9589;
+      --gold: #e5b96f;
+      --gold-bright: #f8dfa8;
+      --ember: #b83b36;
+      --crimson: #7f1d28;
     }
 
     *, *::before, *::after {
@@ -39,201 +35,202 @@
 
     html {
       background: var(--bg);
-      color: var(--text);
-      font-family: 'Poppins', sans-serif;
+      color: var(--ivory);
+      font-family: 'Space Grotesk', sans-serif;
       overflow-x: hidden;
       -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
     }
 
     body {
       background: var(--bg);
-      color: var(--text);
+      color: var(--ivory);
       overflow-x: hidden;
       position: relative;
-      cursor: default;
     }
 
     @media (hover: hover) and (pointer: fine) {
-      body.has-custom-cursor {
-        cursor: none;
-      }
-      body.has-custom-cursor a,
-      body.has-custom-cursor button {
+      body.has-cursor,
+      body.has-cursor a,
+      body.has-cursor button {
         cursor: none;
       }
     }
 
-    /* Lenis smooth scroll baseline */
     html.lenis, html.lenis body { height: auto; }
     .lenis.lenis-smooth { scroll-behavior: auto !important; }
-    .lenis.lenis-smooth [data-lenis-prevent] { overscroll-behavior: contain; }
     .lenis.lenis-stopped { overflow: hidden; }
 
-    /* Fixed thin glowing scroll-progress bar */
-    .scroll-progress {
+    /* ---- Top Glowing Progress Hairline ---- */
+    .progress-track {
       position: fixed;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 3px;
+      top: 0; left: 0; right: 0;
+      height: 2px;
       z-index: 999;
-      background: rgba(255, 255, 255, 0.05);
+      background: rgba(245, 239, 230, 0.06);
       pointer-events: none;
     }
-    .scroll-progress-bar {
-      height: 100%;
-      width: 100%;
+    .progress-fill {
+      width: 100%; height: 100%;
       transform-origin: left center;
       transform: scaleX(0);
-      background: linear-gradient(90deg, var(--teal), var(--crimson), var(--magenta), var(--gold));
-      box-shadow: 0 0 14px rgba(226, 15, 139, 0.75);
+      background: linear-gradient(90deg, var(--crimson), var(--ember), var(--gold), var(--gold-bright));
+      box-shadow: 0 0 12px rgba(229, 185, 111, 0.65);
       will-change: transform;
     }
 
-    /* Barely visible film-grain overlay */
-    .film-grain {
+    /* ---- Editorial Film Grain Overlay ---- */
+    .grain {
       position: fixed;
       inset: 0;
       z-index: 900;
       pointer-events: none;
-      opacity: 0.045;
-      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
-      background-size: 180px 180px;
+      opacity: 0.038;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.88' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      background-size: 200px 200px;
       mix-blend-mode: overlay;
     }
 
-    /* Ambient shifting gradient background */
-    .ambient-bg {
+    /* ---- Subtle Ambient Glow Orbs ---- */
+    .ambient {
       position: fixed;
       inset: 0;
       z-index: 0;
       pointer-events: none;
       overflow: hidden;
     }
-    .orb {
+    .glow {
       position: absolute;
       border-radius: 50%;
-      filter: blur(110px);
-      opacity: 0.34;
+      filter: blur(130px);
       will-change: transform;
     }
-    .orb-1 {
-      width: 52vw; height: 52vw;
-      top: -16vw; left: -12vw;
-      background: radial-gradient(circle, var(--crimson), transparent 68%);
-    }
-    .orb-2 {
+    .glow-gold {
       width: 48vw; height: 48vw;
-      bottom: -16vw; right: -10vw;
-      background: radial-gradient(circle, var(--teal), transparent 68%);
+      top: -18vw; left: 26vw;
+      background: radial-gradient(circle, rgba(229, 185, 111, 0.14), transparent 70%);
     }
-    .orb-3 {
-      width: 38vw; height: 38vw;
-      top: 38%; left: 32%;
-      background: radial-gradient(circle, var(--magenta), transparent 70%);
-      opacity: 0.2;
+    .glow-ember {
+      width: 46vw; height: 46vw;
+      bottom: -16vw; right: -10vw;
+      background: radial-gradient(circle, rgba(184, 59, 54, 0.16), transparent 70%);
+    }
+    .glow-deep {
+      width: 40vw; height: 40vw;
+      top: 40%; left: -14vw;
+      background: radial-gradient(circle, rgba(127, 29, 40, 0.15), transparent 72%);
     }
 
-    /* Custom magnetic cursor */
+    /* ---- Custom Magnetic Cursor (Desktop) ---- */
     .cursor-dot,
-    .cursor-pill {
+    .cursor-ring {
       position: fixed;
-      top: 0;
-      left: 0;
+      top: 0; left: 0;
       pointer-events: none;
       z-index: 1000;
-      transform: translate(-50%, -50%);
-      will-change: transform, opacity;
       opacity: 0;
-    }
-    .cursor-dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: var(--gold);
-      box-shadow: 0 0 12px var(--gold);
+      will-change: transform, opacity;
       transition: opacity 0.25s ease;
     }
-    .cursor-pill {
-      width: 38px;
-      height: 38px;
-      border-radius: 999px;
-      border: 1px solid rgba(255, 255, 255, 0.45);
+    .cursor-dot {
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: var(--gold-bright);
+    }
+    .cursor-ring {
+      width: 36px; height: 36px;
+      border-radius: 50%;
+      border: 1px solid rgba(229, 185, 111, 0.48);
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 0.62rem;
+      font-size: 0.58rem;
       font-weight: 600;
-      letter-spacing: 0.16em;
+      letter-spacing: 0.18em;
       text-transform: uppercase;
       color: var(--bg);
       background: transparent;
-      transition: width 0.3s cubic-bezier(.22,1,.36,1), height 0.3s cubic-bezier(.22,1,.36,1), background 0.3s ease, border-color 0.3s ease, opacity 0.25s ease;
+      transition: width 0.32s cubic-bezier(.22,1,.36,1), height 0.32s cubic-bezier(.22,1,.36,1), background 0.3s ease, border-color 0.3s ease, opacity 0.25s ease;
     }
-    .cursor-pill.active {
-      width: 86px;
-      height: 86px;
+    .cursor-ring.is-active {
+      width: 82px; height: 82px;
       background: var(--gold);
       border-color: var(--gold);
-      box-shadow: 0 0 32px rgba(255, 203, 5, 0.45);
+      box-shadow: 0 0 36px rgba(229, 185, 111, 0.42);
     }
-    .cursor-pill span {
+    .cursor-ring span {
       opacity: 0;
       transform: scale(0.75);
       transition: opacity 0.2s ease, transform 0.2s ease;
     }
-    .cursor-pill.active span {
+    .cursor-ring.is-active span {
       opacity: 1;
       transform: scale(1);
     }
     @media (hover: none), (pointer: coarse) {
-      .cursor-dot, .cursor-pill { display: none !important; }
+      .cursor-dot, .cursor-ring { display: none !important; }
     }
 
-    /* Sticky minimal header */
-    .topbar {
+    /* ---- Minimal Floating Header ---- */
+    .nav {
       position: fixed;
-      top: 0;
-      left: 0;
-      right: 0;
+      top: 0; left: 0; right: 0;
       z-index: 100;
-      padding: 1rem clamp(1.25rem, 4vw, 3.2rem);
+      padding: 1.15rem clamp(1.25rem, 4vw, 3.2rem);
       display: flex;
       align-items: center;
       justify-content: space-between;
-      background: linear-gradient(to bottom, rgba(6,4,10,0.78), rgba(6,4,10,0));
-      backdrop-filter: blur(8px);
-      -webkit-backdrop-filter: blur(8px);
+      border-bottom: 1px solid rgba(245, 239, 230, 0.05);
+      background: rgba(5, 5, 7, 0.45);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
     }
-    .topbar-brand {
+    .nav-brand {
       display: inline-flex;
       align-items: center;
-      gap: 0.7rem;
+      gap: 0.65rem;
       text-decoration: none;
-      color: var(--text);
+      color: var(--ivory);
     }
-    .topbar-logo {
-      width: 34px;
-      height: 36px;
+    .nav-brand img {
+      width: 30px;
+      height: 30px;
       object-fit: contain;
-      filter: drop-shadow(0 0 10px rgba(223, 16, 59, 0.55));
+      filter: drop-shadow(0 0 10px rgba(229, 185, 111, 0.45));
     }
-    .topbar-title {
-      font-family: 'Anton', sans-serif;
-      font-size: 1.15rem;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
+    .nav-brand span {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.32rem;
+      letter-spacing: 0.12em;
+      line-height: 1;
+      padding-top: 2px;
     }
-    .topbar-meta {
-      font-size: 0.7rem;
-      letter-spacing: 0.18em;
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      font-size: 0.68rem;
+      letter-spacing: 0.22em;
       text-transform: uppercase;
-      color: var(--muted);
-      border: 1px solid var(--border);
-      padding: 0.38rem 0.85rem;
+      color: var(--stone);
+    }
+    .nav-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.4rem 0.9rem;
       border-radius: 999px;
-      background: var(--surface);
-      backdrop-filter: blur(10px);
+      border: 1px solid var(--border);
+      color: var(--gold-bright);
+      text-decoration: none;
+      transition: border-color 0.3s ease, background 0.3s ease;
+    }
+    .nav-pill:hover {
+      border-color: var(--gold);
+      background: rgba(229, 185, 111, 0.08);
+    }
+    @media (max-width: 640px) {
+      .nav-loc { display: none; }
     }
 
     main {
@@ -242,653 +239,673 @@
     }
 
     /* ============================================================
-       1. FULL-SCREEN "COMING SOON" HERO
+       1. MONUMENTAL "COMING SOON" HERO
     ============================================================ */
     .hero {
       position: relative;
       min-height: 100svh;
       display: flex;
       flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      padding: 5.5rem 1.5rem 2.5rem;
+      justify-content: space-between;
+      padding: 5.5rem clamp(1.25rem, 4vw, 3.2rem) 2rem;
       overflow: hidden;
     }
 
-    /* Parallax blurred background collage from zip assets */
-    .hero-bg-layer {
+    /* Slow-parallax muted cinematic backdrop */
+    .hero-media {
       position: absolute;
-      inset: -8%;
+      inset: -6%;
       z-index: -2;
-      overflow: hidden;
       pointer-events: none;
-    }
-    .hero-bg-main {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      opacity: 0.28;
-      filter: saturate(1.15) contrast(1.08) blur(2px);
-      transform: scale(1.08);
-      will-change: transform;
-    }
-    .hero-float-shot {
-      position: absolute;
-      border-radius: 14px;
       overflow: hidden;
-      border: 1px solid rgba(255,255,255,0.14);
-      opacity: 0.22;
-      box-shadow: 0 24px 60px rgba(0,0,0,0.6);
-      will-change: transform;
-      display: none;
     }
-    @media (min-width: 900px) {
-      .hero-float-shot { display: block; }
-    }
-    .hero-float-shot img {
+    .hero-media img {
       width: 100%;
       height: 100%;
       object-fit: cover;
-      filter: saturate(1.05) blur(1px);
+      opacity: 0.24;
+      filter: sepia(0.35) contrast(1.12) brightness(0.72) saturate(0.85);
+      transform: scale(1.06);
+      will-change: transform;
     }
-    .hero-float-1 { width: 220px; height: 260px; top: 16%; left: 6%; transform: rotate(-6deg); }
-    .hero-float-2 { width: 210px; height: 270px; bottom: 16%; right: 6%; transform: rotate(5deg); }
-    .hero-vignette {
+    .hero-scrim {
       position: absolute;
       inset: 0;
       z-index: -1;
       background:
-        radial-gradient(ellipse at center, rgba(6,4,10,0.28) 0%, rgba(6,4,10,0.88) 72%, var(--bg) 100%),
-        linear-gradient(to bottom, rgba(6,4,10,0.65) 0%, transparent 25%, transparent 72%, var(--bg) 100%);
+        radial-gradient(ellipse 68% 60% at 50% 48%, rgba(5, 5, 7, 0.22) 0%, rgba(5, 5, 7, 0.82) 70%, var(--bg) 100%),
+        linear-gradient(to bottom, rgba(5,5,7,0.72) 0%, transparent 22%, transparent 72%, var(--bg) 100%);
     }
 
-    .hero-emblem {
-      width: clamp(78px, 11vw, 118px);
-      height: auto;
-      margin-bottom: 1.25rem;
-      filter: drop-shadow(0 0 28px rgba(223, 16, 59, 0.65));
+    .hero-center {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 1.5rem 0;
+    }
+
+    /* Recolored Phoenix emblem inside delicate rotating celestial ring */
+    .emblem-stage {
+      position: relative;
+      width: clamp(118px, 14vw, 168px);
+      height: clamp(118px, 14vw, 168px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: clamp(1.1rem, 2.5vh, 1.8rem);
       opacity: 0;
-      transform: scale(0.82);
+      transform: scale(0.86);
+    }
+    .emblem-orbit {
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      border: 1px solid rgba(229, 185, 111, 0.22);
+      border-top-color: rgba(248, 223, 168, 0.72);
+      animation: orbitSpin 18s linear infinite;
+    }
+    .emblem-orbit::after {
+      content: "";
+      position: absolute;
+      top: -3px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--gold-bright);
+      box-shadow: 0 0 12px var(--gold);
+    }
+    .emblem-orbit-inner {
+      position: absolute;
+      inset: 12px;
+      border-radius: 50%;
+      border: 1px dashed rgba(245, 239, 230, 0.12);
+      animation: orbitSpin 28s linear infinite reverse;
+    }
+    @keyframes orbitSpin {
+      from { transform: rotate(0deg); }
+      to   { transform: rotate(360deg); }
+    }
+    .emblem-img {
+      width: 68%;
+      height: 68%;
+      object-fit: contain;
+      filter: drop-shadow(0 0 28px rgba(229, 185, 111, 0.42)) drop-shadow(0 0 48px rgba(184, 59, 54, 0.26));
+      animation: emblemFloat 5.5s ease-in-out infinite;
+    }
+    @keyframes emblemFloat {
+      0%, 100% { transform: translateY(0); }
+      50%      { transform: translateY(-5px); }
     }
 
-    .hero-badge {
+    .eyebrow-pill {
       display: inline-flex;
       align-items: center;
       gap: 0.6rem;
-      padding: 0.45rem 1.2rem;
+      padding: 0.42rem 1.15rem;
       border-radius: 999px;
-      border: 1px solid rgba(255, 203, 5, 0.5);
-      background: rgba(255, 203, 5, 0.08);
-      backdrop-filter: blur(12px);
-      color: var(--gold);
-      font-size: 0.72rem;
-      font-weight: 600;
-      letter-spacing: 0.24em;
-      text-transform: uppercase;
-      margin-bottom: 1.2rem;
-      box-shadow: 0 0 30px rgba(255, 203, 5, 0.16);
-      opacity: 0;
-      transform: translateY(16px);
-    }
-    .hero-badge-dot {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: var(--gold);
-      box-shadow: 0 0 12px var(--gold);
-      animation: blinkPulse 1.6s ease-in-out infinite;
-    }
-    @keyframes blinkPulse {
-      0%, 100% { transform: scale(1); opacity: 1; }
-      50% { transform: scale(1.6); opacity: 0.45; }
-    }
-
-    .hero-kicker {
-      font-size: clamp(0.75rem, 1.5vw, 0.92rem);
-      letter-spacing: 0.34em;
-      text-transform: uppercase;
-      color: var(--cyan);
+      border: 1px solid var(--border-strong);
+      background: rgba(229, 185, 111, 0.06);
+      font-size: 0.66rem;
       font-weight: 500;
-      margin-bottom: 0.55rem;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: var(--gold-bright);
+      margin-bottom: clamp(0.9rem, 2vh, 1.3rem);
       opacity: 0;
-      transform: translateY(16px);
+      transform: translateY(14px);
+    }
+    .pulse-dot {
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: var(--gold-bright);
+      box-shadow: 0 0 10px var(--gold);
+      animation: softPulse 1.8s ease-in-out infinite;
+    }
+    @keyframes softPulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50%      { opacity: 0.35; transform: scale(1.45); }
     }
 
-    .hero-title {
-      font-family: 'Anton', sans-serif;
-      font-size: clamp(4.1rem, 15vw, 11.2rem);
-      line-height: 0.88;
-      letter-spacing: 0.015em;
-      text-transform: uppercase;
+    .hero-heading {
       display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 0 0.28em;
+      flex-direction: column;
+      align-items: center;
+      line-height: 0.86;
       overflow: hidden;
     }
-    .hero-word {
-      display: inline-block;
-      background: linear-gradient(110deg, #fffaf3 15%, var(--gold) 52%, var(--rose) 82%, var(--magenta) 100%);
-      -webkit-background-clip: text;
-      background-clip: text;
-      -webkit-text-fill-color: transparent;
-      transform: translateY(115%);
-      opacity: 0;
-      filter: drop-shadow(0 0 42px rgba(223, 16, 59, 0.28));
+    .hero-word-mask {
+      overflow: hidden;
+      display: block;
     }
-    .hero-word.year {
-      font-family: 'Bodoni Moda', serif;
+    .hero-display {
+      display: inline-block;
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(4.8rem, 16vw, 12.2rem);
+      letter-spacing: 0.06em;
+      color: var(--ivory);
+      text-shadow: 0 18px 60px rgba(0, 0, 0, 0.65);
+      transform: translateY(108%);
+      opacity: 0;
+    }
+    .hero-year-line {
+      display: inline-flex;
+      align-items: center;
+      gap: 1.2rem;
+      margin-top: 0.15rem;
+      transform: translateY(108%);
+      opacity: 0;
+    }
+    .hero-year-line::before,
+    .hero-year-line::after {
+      content: "";
+      width: clamp(32px, 6vw, 84px);
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold));
+    }
+    .hero-year-line::after {
+      background: linear-gradient(90deg, var(--gold), transparent);
+    }
+    .hero-year {
+      font-family: 'Cormorant Garamond', serif;
       font-style: italic;
-      font-weight: 700;
-      -webkit-text-fill-color: transparent;
-      -webkit-text-stroke: 1.5px rgba(247, 242, 236, 0.88);
-      background: none;
+      font-weight: 500;
+      font-size: clamp(2.1rem, 5.2vw, 3.8rem);
+      letter-spacing: 0.22em;
+      color: var(--gold);
     }
 
     .hero-tagline {
-      font-family: 'Bodoni Moda', serif;
-      font-style: italic;
-      font-size: clamp(1rem, 2.3vw, 1.4rem);
-      letter-spacing: 0.2em;
+      margin-top: clamp(0.85rem, 1.8vh, 1.25rem);
+      font-size: clamp(0.7rem, 1.3vw, 0.84rem);
+      letter-spacing: 0.36em;
       text-transform: uppercase;
-      color: rgba(247, 242, 236, 0.82);
-      margin-top: 1rem;
+      color: var(--stone);
       opacity: 0;
-      transform: translateY(18px);
+      transform: translateY(14px);
     }
 
-    .hero-status {
-      margin-top: 1.6rem;
-      display: inline-flex;
-      flex-wrap: wrap;
+    /* Clean 3-column bottom bar — zero overlap on any screen height */
+    .hero-footer-bar {
+      width: 100%;
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
       align-items: center;
-      justify-content: center;
-      gap: 0.7rem 1.2rem;
-      padding: 0.65rem 1.4rem;
-      border-radius: 999px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      backdrop-filter: blur(14px);
-      font-size: 0.74rem;
-      letter-spacing: 0.16em;
+      gap: 1rem;
+      padding-top: 1.2rem;
+      border-top: 1px solid rgba(245, 239, 230, 0.08);
+      font-size: 0.68rem;
+      letter-spacing: 0.22em;
       text-transform: uppercase;
-      color: var(--muted);
+      color: var(--stone);
       opacity: 0;
-      transform: translateY(18px);
     }
-    .hero-status strong {
-      color: var(--text);
-      font-weight: 600;
+    .hero-footer-bar .right {
+      text-align: right;
     }
-    .status-sep {
-      width: 4px;
-      height: 4px;
-      border-radius: 50%;
-      background: var(--crimson);
-    }
-
-    /* Magnetic scroll indicator */
-    .scroll-cue {
-      position: relative;
-      margin-top: clamp(1.4rem, 3.2vh, 2.5rem);
+    .scroll-btn {
       display: inline-flex;
       flex-direction: column;
       align-items: center;
-      gap: 0.45rem;
+      gap: 0.4rem;
       text-decoration: none;
-      color: var(--muted);
-      font-size: 0.66rem;
-      letter-spacing: 0.24em;
-      text-transform: uppercase;
-      z-index: 3;
+      color: var(--gold-bright);
       will-change: transform;
-      opacity: 0;
     }
-    .scroll-cue-ring {
-      width: 44px;
-      height: 44px;
+    .scroll-btn-circle {
+      width: 42px;
+      height: 42px;
       border-radius: 50%;
-      border: 1px solid var(--border);
-      background: rgba(255,255,255,0.04);
-      backdrop-filter: blur(10px);
+      border: 1px solid var(--border-strong);
       display: flex;
       align-items: center;
       justify-content: center;
-      transition: border-color 0.3s ease, background 0.3s ease;
+      background: rgba(245, 239, 230, 0.03);
+      transition: background 0.3s ease, border-color 0.3s ease;
     }
-    .scroll-cue:hover .scroll-cue-ring {
-      border-color: var(--gold);
-      background: rgba(255, 203, 5, 0.1);
+    .scroll-btn:hover .scroll-btn-circle {
+      background: rgba(229, 185, 111, 0.14);
+      border-color: var(--gold-bright);
     }
-    .scroll-arrow {
-      width: 14px;
-      height: 14px;
-      border-right: 1.8px solid var(--gold);
-      border-bottom: 1.8px solid var(--gold);
+    .chevron {
+      width: 10px;
+      height: 10px;
+      border-right: 1.5px solid var(--gold-bright);
+      border-bottom: 1.5px solid var(--gold-bright);
       transform: rotate(45deg) translate(-2px, -2px);
-      animation: arrowBounce 1.8s ease-in-out infinite;
+      animation: chevronBob 2s ease-in-out infinite;
     }
-    @keyframes arrowBounce {
-      0%, 100% { transform: rotate(45deg) translate(-3px, -3px); opacity: 0.55; }
-      50% { transform: rotate(45deg) translate(2px, 2px); opacity: 1; }
+    @keyframes chevronBob {
+      0%, 100% { transform: rotate(45deg) translate(-3px, -3px); opacity: 0.5; }
+      50%      { transform: rotate(45deg) translate(2px, 2px); opacity: 1; }
+    }
+    @media (max-width: 640px) {
+      .hero-footer-bar {
+        grid-template-columns: 1fr;
+        justify-items: center;
+        text-align: center;
+        gap: 0.7rem;
+      }
+      .hero-footer-bar .left,
+      .hero-footer-bar .right { display: none; }
     }
 
     /* ============================================================
        2. KINETIC MARQUEE TRANSITION
     ============================================================ */
-    .marquee-section {
+    .marquee-band {
       position: relative;
-      padding: 2.2rem 0;
+      padding: 1.75rem 0;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      background: rgba(11, 10, 14, 0.75);
       overflow: hidden;
-      border-top: 1px solid var(--border-soft);
-      border-bottom: 1px solid var(--border-soft);
-      background: linear-gradient(90deg, rgba(223,16,59,0.12), rgba(226,15,139,0.09), rgba(0,133,169,0.12));
     }
-    .marquee-row {
+    .marquee-track {
       display: flex;
       width: max-content;
       will-change: transform;
     }
-    .marquee-group {
+    .marquee-set {
       display: flex;
       align-items: center;
-      gap: 2.8rem;
-      padding-right: 2.8rem;
-      font-family: 'Anton', sans-serif;
-      font-size: clamp(2rem, 5vw, 3.6rem);
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
-      color: var(--text);
+      gap: 2.6rem;
+      padding-right: 2.6rem;
       white-space: nowrap;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(1.7rem, 3.8vw, 2.9rem);
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--ivory);
     }
-    .marquee-group .outline {
-      color: transparent;
-      -webkit-text-stroke: 1.2px rgba(247, 242, 236, 0.72);
-    }
-    .marquee-group .dot {
-      font-family: 'Bodoni Moda', serif;
+    .marquee-set em {
+      font-style: italic;
       color: var(--gold);
-      font-size: 0.68em;
+      text-transform: none;
+      letter-spacing: 0.02em;
+    }
+    .marquee-set .diamond {
+      font-size: 0.48em;
+      color: var(--ember);
     }
 
     /* ============================================================
-       3. SCROLL-LINKED "GLIMPSE OF LAST YEAR" HORIZONTAL GALLERY
+       3. EDITORIAL FILM-STRIP "GLIMPSE OF LAST YEAR"
     ============================================================ */
-    .gallery-section {
+    .archive-section {
       position: relative;
-      padding: 5.5rem 0 4rem;
+      padding: clamp(4.5rem, 8vh, 6rem) 0 3.5rem;
       overflow: hidden;
     }
-    .gallery-header {
-      padding: 0 clamp(1.5rem, 6vw, 5rem);
-      margin-bottom: 2.5rem;
+    .archive-head {
+      padding: 0 clamp(1.5rem, 5vw, 4.5rem);
+      margin-bottom: 2.4rem;
       display: flex;
       flex-wrap: wrap;
       align-items: flex-end;
       justify-content: space-between;
-      gap: 1rem;
+      gap: 1.2rem;
     }
-    .eyebrow {
-      font-size: 0.72rem;
-      letter-spacing: 0.28em;
+    .kicker {
+      font-size: 0.68rem;
+      letter-spacing: 0.3em;
       text-transform: uppercase;
       color: var(--gold);
-      font-weight: 600;
-      margin-bottom: 0.45rem;
+      margin-bottom: 0.5rem;
     }
-    .section-heading {
-      font-family: 'Bodoni Moda', serif;
-      font-size: clamp(2.2rem, 5vw, 4rem);
-      font-weight: 700;
-      line-height: 1.02;
+    .display-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2.4rem, 5.2vw, 4.2rem);
+      font-weight: 500;
+      line-height: 1;
+      color: var(--ivory);
     }
-    .section-heading em {
-      color: var(--rose);
+    .display-title em {
       font-style: italic;
+      color: var(--gold);
     }
-    .gallery-hint {
-      font-size: 0.78rem;
-      letter-spacing: 0.14em;
+    .archive-sub {
+      font-size: 0.72rem;
+      letter-spacing: 0.2em;
       text-transform: uppercase;
-      color: var(--muted);
+      color: var(--stone);
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+    .archive-sub::before {
+      content: "";
+      width: 28px;
+      height: 1px;
+      background: var(--gold);
     }
 
-    .gallery-viewport {
+    .film-viewport {
       width: 100%;
       overflow: hidden;
     }
-    .gallery-track {
+    .film-track {
       display: flex;
-      align-items: center;
-      gap: clamp(1.25rem, 2.8vw, 2.4rem);
-      padding: 1rem clamp(1.5rem, 6vw, 5rem) 2rem;
+      align-items: flex-start;
+      gap: clamp(1.4rem, 3vw, 2.8rem);
+      padding: 0.5rem clamp(1.5rem, 5vw, 4.5rem) 2rem;
       width: max-content;
       will-change: transform;
     }
 
-    .gallery-card {
-      position: relative;
+    .frame-card {
       flex: 0 0 auto;
-      border-radius: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+    .frame-card.wide .frame-box { width: clamp(310px, 44vw, 590px); height: clamp(230px, 46vh, 390px); }
+    .frame-card.tall .frame-box { width: clamp(230px, 24vw, 330px); height: clamp(290px, 52vh, 430px); }
+    .frame-card.sq   .frame-box { width: clamp(250px, 28vw, 370px); height: clamp(250px, 46vh, 380px); }
+
+    .frame-box {
+      position: relative;
+      border-radius: 6px;
       overflow: hidden;
       border: 1px solid var(--border);
-      background: #100b17;
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.52);
-      transition: border-color 0.35s ease;
+      background: #0d0c11;
+      transition: border-color 0.4s ease;
     }
-    .gallery-card.wide { width: clamp(320px, 46vw, 620px); height: clamp(240px, 50vh, 430px); }
-    .gallery-card.tall { width: clamp(240px, 26vw, 350px); height: clamp(300px, 56vh, 470px); }
-    .gallery-card.sq   { width: clamp(260px, 30vw, 390px); height: clamp(260px, 50vh, 410px); }
-    .gallery-card:hover {
-      border-color: rgba(255, 203, 5, 0.55);
+    .frame-card:hover .frame-box {
+      border-color: var(--border-strong);
     }
-
-    .gallery-img-wrap {
-      width: 100%;
-      height: 100%;
-      overflow: hidden;
-    }
-    .gallery-img {
+    .frame-img {
       width: 118%;
       height: 100%;
       margin-left: -9%;
       object-fit: cover;
-      transition: transform 0.65s cubic-bezier(.22,1,.36,1), filter 0.45s ease;
+      filter: saturate(0.88) contrast(1.04) brightness(0.92);
+      transition: transform 0.75s cubic-bezier(.22,1,.36,1), filter 0.55s ease;
       will-change: transform;
     }
-    .gallery-card:hover .gallery-img {
+    .frame-card:hover .frame-img {
       transform: scale(1.06);
-      filter: brightness(0.88) saturate(1.18);
+      filter: saturate(1.16) contrast(1.06) brightness(1);
     }
-
-    .gallery-caption {
-      position: absolute;
-      inset: auto 0 0 0;
-      padding: 2.2rem 1.4rem 1.3rem;
-      background: linear-gradient(to top, rgba(6,4,10,0.92), rgba(6,4,10,0.35) 60%, transparent);
-      transform: translateY(10px);
-      opacity: 0.92;
-      transition: transform 0.4s cubic-bezier(.22,1,.36,1), opacity 0.4s ease;
+    .frame-meta {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-top: 0.35rem;
+      border-top: 1px solid rgba(245, 239, 230, 0.1);
     }
-    .gallery-card:hover .gallery-caption {
-      transform: translateY(0);
-      opacity: 1;
+    .frame-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.25rem;
+      font-weight: 500;
+      color: var(--ivory);
     }
-    .gallery-tag {
-      font-size: 0.65rem;
-      letter-spacing: 0.22em;
-      text-transform: uppercase;
+    .frame-idx {
+      font-size: 0.68rem;
+      letter-spacing: 0.18em;
       color: var(--gold);
-      margin-bottom: 0.25rem;
+      font-variant-numeric: tabular-nums;
     }
-    .gallery-title {
-      font-family: 'Bodoni Moda', serif;
-      font-size: 1.3rem;
-      font-weight: 700;
-      color: var(--text);
+    .frame-cat {
+      font-size: 0.68rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--stone);
+      margin-top: -0.5rem;
     }
 
-    /* Mobile fallback: smooth native horizontal scroll */
     @media (max-width: 900px) {
-      .gallery-viewport {
+      .film-viewport {
         overflow-x: auto;
         scroll-snap-type: x mandatory;
         -webkit-overflow-scrolling: touch;
         scrollbar-width: none;
       }
-      .gallery-viewport::-webkit-scrollbar { display: none; }
-      .gallery-card { scroll-snap-align: center; }
-      .gallery-img { width: 100%; margin-left: 0; }
+      .film-viewport::-webkit-scrollbar { display: none; }
+      .frame-card { scroll-snap-align: center; }
+      .frame-img { width: 100%; margin-left: 0; }
     }
 
     /* ============================================================
-       4. PINNED NUMBERS & MEMORIES SECTION
+       4. PINNED MANIFESTO & ARCHITECTURAL STATS
     ============================================================ */
-    .memories-section {
+    .memories {
       position: relative;
       min-height: 100svh;
       display: flex;
       align-items: center;
       justify-content: center;
-      padding: 5rem clamp(1.5rem, 6vw, 5rem);
+      padding: clamp(5rem, 10vh, 7rem) clamp(1.5rem, 5vw, 4.5rem);
       overflow: hidden;
+      border-top: 1px solid var(--border);
     }
-    .memories-inner {
+    .memories-watermark {
+      position: absolute;
+      width: min(560px, 85vw);
+      opacity: 0.045;
+      pointer-events: none;
+      z-index: 0;
+      filter: blur(0.5px);
+    }
+    .memories-wrap {
+      position: relative;
+      z-index: 1;
       width: 100%;
       max-width: 1180px;
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 3rem;
-    }
-    @media (min-width: 900px) {
-      .memories-inner {
-        grid-template-columns: 1.15fr 0.85fr;
-        align-items: center;
-        gap: 4.5rem;
-      }
+      display: flex;
+      flex-direction: column;
+      gap: clamp(3rem, 6vh, 4.5rem);
     }
 
-    .manifesto {
-      font-family: 'Bodoni Moda', 'Georgia', serif;
-      font-size: clamp(1.75rem, 3.6vw, 3.1rem);
-      line-height: 1.24;
-      font-weight: 700;
-      letter-spacing: -0.005em;
+    .manifesto-copy {
+      max-width: 960px;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(2rem, 4.4vw, 3.65rem);
+      font-weight: 500;
+      line-height: 1.22;
+      color: var(--ivory);
     }
-    .manifesto .word {
+    .manifesto-copy .w {
       display: inline-block;
-      margin-right: 0.24em;
-      opacity: 0.28;
+      margin-right: 0.22em;
+      opacity: 0.2;
       will-change: opacity;
-      transition: color 0.3s ease;
     }
-    .manifesto .word.accent {
+    .manifesto-copy .w.g {
       color: var(--gold);
       font-style: italic;
     }
-    .manifesto .word.crimson {
-      color: var(--rose);
-      font-style: italic;
-    }
 
-    .stats-grid {
+    /* Architectural hairline stat strip */
+    .stats-strip {
       display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 1rem;
+      grid-template-columns: repeat(4, 1fr);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
     }
-    .stat-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 1.6rem 1.3rem;
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      position: relative;
-      overflow: hidden;
-      transition: transform 0.35s ease, border-color 0.35s ease;
+    .stat-item {
+      padding: clamp(1.5rem, 3vw, 2.4rem) clamp(0.8rem, 2vw, 1.8rem);
+      border-right: 1px solid var(--border);
     }
-    .stat-card::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(135deg, rgba(223,16,59,0.12), transparent 55%);
-      pointer-events: none;
-    }
-    .stat-card:hover {
-      transform: translateY(-4px);
-      border-color: rgba(255, 203, 5, 0.45);
-    }
-    .stat-value {
-      font-family: 'Anton', sans-serif;
-      font-size: clamp(2.4rem, 5vw, 3.7rem);
+    .stat-item:last-child { border-right: none; }
+    .stat-num {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(2.8rem, 5.8vw, 4.6rem);
       line-height: 1;
-      letter-spacing: 0.02em;
-      background: linear-gradient(135deg, var(--text), var(--gold));
-      -webkit-background-clip: text;
-      background-clip: text;
-      -webkit-text-fill-color: transparent;
+      letter-spacing: 0.03em;
+      color: var(--gold-bright);
       margin-bottom: 0.45rem;
     }
-    .stat-label {
-      font-size: 0.72rem;
-      letter-spacing: 0.16em;
+    .stat-lbl {
+      font-size: 0.7rem;
+      letter-spacing: 0.2em;
       text-transform: uppercase;
-      color: var(--muted);
+      color: var(--stone);
+      line-height: 1.45;
+    }
+    @media (max-width: 760px) {
+      .stats-strip { grid-template-columns: repeat(2, 1fr); }
+      .stat-item:nth-child(2) { border-right: none; }
+      .stat-item:nth-child(1),
+      .stat-item:nth-child(2) { border-bottom: 1px solid var(--border); }
     }
 
     /* ============================================================
-       5. MINIMAL "STAY TUNED" TEASER FOOTER
+       5. MINIMAL "STAY TUNED" FOOTER
     ============================================================ */
-    .footer-section {
+    .footer {
       position: relative;
-      padding: 5.5rem clamp(1.5rem, 5vw, 4rem) 2.6rem;
+      padding: clamp(5rem, 10vh, 7.5rem) clamp(1.5rem, 5vw, 4rem) 2.5rem;
       display: flex;
       flex-direction: column;
       align-items: center;
       text-align: center;
-    }
-    .stay-card {
-      width: 100%;
-      max-width: 820px;
-      padding: clamp(2.5rem, 6vw, 4.2rem) clamp(1.5rem, 5vw, 3.5rem);
-      border-radius: 28px;
-      background: linear-gradient(155deg, rgba(255,255,255,0.065), rgba(255,255,255,0.02));
-      border: 1px solid var(--border);
-      backdrop-filter: blur(18px);
-      -webkit-backdrop-filter: blur(18px);
-      box-shadow: 0 32px 90px rgba(0, 0, 0, 0.55);
-      position: relative;
       overflow: hidden;
     }
-    .stay-card::after {
+    .invite-card {
+      position: relative;
+      width: 100%;
+      max-width: 820px;
+      padding: clamp(2.8rem, 6vw, 4.8rem) clamp(1.5rem, 5vw, 3.8rem);
+      border-radius: 20px;
+      background: linear-gradient(160deg, rgba(245, 239, 230, 0.05), rgba(245, 239, 230, 0.015));
+      border: 1px solid var(--border);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      overflow: hidden;
+    }
+    .invite-card::before {
       content: "";
       position: absolute;
-      width: 320px;
-      height: 320px;
-      top: -120px;
-      right: -100px;
-      background: radial-gradient(circle, rgba(226, 15, 139, 0.25), transparent 70%);
+      inset: -40% -20% auto -20%;
+      height: 75%;
+      background: radial-gradient(ellipse at center, rgba(229, 185, 111, 0.14), transparent 68%);
       pointer-events: none;
     }
-    .stay-logo {
-      width: 68px;
-      height: 68px;
+    .invite-logo {
+      width: 76px;
+      height: 76px;
       object-fit: contain;
-      margin-bottom: 1.2rem;
-      opacity: 0.92;
-      filter: drop-shadow(0 0 18px rgba(255, 255, 255, 0.22));
+      margin-bottom: 1.4rem;
+      filter: drop-shadow(0 0 24px rgba(229, 185, 111, 0.45));
     }
-    .stay-title {
-      font-family: 'Bodoni Moda', serif;
-      font-size: clamp(2rem, 4.8vw, 3.4rem);
-      font-weight: 700;
-      margin-bottom: 0.85rem;
-      line-height: 1.05;
+    .invite-heading {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2.4rem, 5.4vw, 4rem);
+      font-weight: 500;
+      line-height: 1.04;
+      margin-bottom: 1rem;
     }
-    .stay-title em {
-      color: var(--gold);
+    .invite-heading em {
       font-style: italic;
+      color: var(--gold);
     }
-    .stay-copy {
-      max-width: 500px;
-      margin: 0 auto 2rem;
-      font-size: 0.95rem;
-      line-height: 1.68;
-      color: var(--muted);
+    .invite-text {
+      max-width: 480px;
+      margin: 0 auto 2.2rem;
+      font-size: 0.92rem;
+      line-height: 1.72;
+      color: var(--stone);
     }
-
-    .btn-row {
+    .cta-row {
       display: flex;
       flex-wrap: wrap;
       justify-content: center;
       gap: 0.9rem;
     }
-    .mag-btn {
+    .btn {
       display: inline-flex;
       align-items: center;
-      gap: 0.6rem;
-      padding: 0.95rem 1.85rem;
+      gap: 0.55rem;
+      padding: 0.92rem 1.9rem;
       border-radius: 999px;
-      text-decoration: none;
-      font-size: 0.78rem;
+      font-size: 0.72rem;
       font-weight: 600;
-      letter-spacing: 0.16em;
+      letter-spacing: 0.2em;
       text-transform: uppercase;
-      transition: background 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+      text-decoration: none;
+      transition: background 0.3s ease, border-color 0.3s ease, color 0.3s ease;
       will-change: transform;
     }
-    .mag-btn-primary {
-      background: linear-gradient(135deg, var(--crimson), var(--magenta));
-      color: var(--text);
-      border: 1px solid rgba(255, 255, 255, 0.18);
-      box-shadow: 0 14px 36px rgba(223, 16, 59, 0.38);
+    .btn-gold {
+      background: linear-gradient(135deg, var(--gold), #cfa053);
+      color: var(--bg);
+      border: 1px solid var(--gold-bright);
     }
-    .mag-btn-primary:hover {
-      box-shadow: 0 18px 46px rgba(226, 15, 139, 0.55);
+    .btn-gold:hover {
+      background: linear-gradient(135deg, var(--gold-bright), var(--gold));
     }
-    .mag-btn-ghost {
-      background: var(--surface);
-      color: var(--text);
+    .btn-outline {
+      background: transparent;
+      color: var(--ivory);
       border: 1px solid var(--border);
     }
-    .mag-btn-ghost:hover {
+    .btn-outline:hover {
       border-color: var(--gold);
-      background: rgba(255, 203, 5, 0.08);
+      color: var(--gold-bright);
     }
 
-    .footer-meta {
-      margin-top: 3rem;
+    .legal {
       width: 100%;
       max-width: 1180px;
-      padding-top: 1.5rem;
-      border-top: 1px solid var(--border-soft);
+      margin-top: 3.5rem;
+      padding-top: 1.4rem;
+      border-top: 1px solid rgba(245, 239, 230, 0.08);
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 0.8rem 1.5rem;
-      font-size: 0.74rem;
-      letter-spacing: 0.1em;
-      color: var(--muted);
+      gap: 0.7rem 1.5rem;
+      font-size: 0.7rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--stone);
     }
-    .footer-meta strong {
-      color: var(--text);
-      font-weight: 600;
+    .legal strong {
+      color: var(--ivory);
+      font-weight: 500;
     }
     @media (max-width: 600px) {
-      .topbar-meta { display: none; }
-      .footer-meta { justify-content: center; text-align: center; }
+      .legal { justify-content: center; text-align: center; }
     }
   </style>
 </head>
 <body>
-  <!-- Thin glowing scroll-progress bar -->
-  <div class="scroll-progress" aria-hidden="true">
-    <div class="scroll-progress-bar" id="progressBar"></div>
+  <!-- Scroll Progress Hairline -->
+  <div class="progress-track" aria-hidden="true">
+    <div class="progress-fill" id="progressFill"></div>
   </div>
 
-  <!-- Film grain overlay -->
-  <div class="film-grain" aria-hidden="true"></div>
+  <!-- Cinematic Film Grain -->
+  <div class="grain" aria-hidden="true"></div>
 
-  <!-- Shifting ambient gradients -->
-  <div class="ambient-bg" aria-hidden="true">
-    <div class="orb orb-1" id="orb1"></div>
-    <div class="orb orb-2" id="orb2"></div>
-    <div class="orb orb-3" id="orb3"></div>
+  <!-- Soft Ambient Glows -->
+  <div class="ambient" aria-hidden="true">
+    <div class="glow glow-gold" id="glowGold"></div>
+    <div class="glow glow-ember" id="glowEmber"></div>
+    <div class="glow glow-deep" id="glowDeep"></div>
   </div>
 
-  <!-- Custom Cursor (Desktop only) -->
-  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
-  <div class="cursor-pill" id="cursorPill" aria-hidden="true"><span id="cursorLabel">VIEW</span></div>
+  <!-- Custom Cursor (Desktop) -->
+  <div class="cursor-dot" id="cDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cRing" aria-hidden="true"><span id="cLabel">VIEW</span></div>
 
   <!-- Minimal Header -->
-  <header class="topbar">
-    <a href="#top" class="topbar-brand">
-      <img src="assets/logo-phoenix-color.png" alt="Revivals Phoenix Logo" class="topbar-logo" />
-      <span class="topbar-title">Revivals '27</span>
+  <header class="nav">
+    <a href="#top" class="nav-brand">
+      <img src="assets/logo-phoenix-gold.png" alt="Revivals Phoenix Emblem" />
+      <span>Revivals</span>
     </a>
-    <span class="topbar-meta">Madras Medical College · Est. 1835</span>
+    <div class="nav-right">
+      <span class="nav-loc">Madras Medical College · Chennai</span>
+      <a href="#stay-tuned" class="nav-pill magnetic">Coming Soon</a>
+    </div>
   </header>
 
   <main id="top">
@@ -896,251 +913,208 @@
          1. FULL-SCREEN "COMING SOON" HERO
     ============================================================ -->
     <section class="hero" id="hero">
-      <div class="hero-bg-layer" aria-hidden="true">
-        <img src="assets/hero-concert.jpg" alt="" class="hero-bg-main" id="heroBgMain" />
-        <div class="hero-float-shot hero-float-1" id="heroFloat1">
-          <img src="assets/band-sparks.jpg" alt="" />
-        </div>
-        <div class="hero-float-shot hero-float-2" id="heroFloat2">
-          <img src="assets/dance-red.jpg" alt="" />
-        </div>
+      <div class="hero-media" aria-hidden="true">
+        <img src="assets/hero-concert.jpg" alt="" id="heroParallax" />
       </div>
-      <div class="hero-vignette" aria-hidden="true"></div>
+      <div class="hero-scrim" aria-hidden="true"></div>
 
-      <img src="assets/logo-phoenix-color.png" alt="Revivals Official Phoenix Emblem" class="hero-emblem" />
+      <div class="hero-center">
+        <div class="emblem-stage" id="emblemStage">
+          <div class="emblem-orbit"></div>
+          <div class="emblem-orbit-inner"></div>
+          <img src="assets/logo-phoenix-gold.png" alt="Revivals Official Phoenix Crest" class="emblem-img" />
+        </div>
 
-      <div class="hero-badge">
-        <span class="hero-badge-dot"></span>
-        Coming Soon · 2027
-      </div>
+        <div class="eyebrow-pill" id="heroBadge">
+          <span class="pulse-dot"></span>
+          <span>Coming Soon · Next Edition</span>
+        </div>
 
-      <div class="hero-kicker">Madras Medical College Presents</div>
+        <h1 class="hero-heading" aria-label="Revivals 2027">
+          <span class="hero-word-mask">
+            <span class="hero-display" id="heroWord">REVIVALS</span>
+          </span>
+          <span class="hero-word-mask">
+            <span class="hero-year-line" id="heroYearLine">
+              <span class="hero-year">2027</span>
+            </span>
+          </span>
+        </h1>
 
-      <h1 class="hero-title" aria-label="Revivals 2027">
-        <span class="hero-word">REVIVALS</span>
-        <span class="hero-word year">2027</span>
-      </h1>
-
-      <div class="hero-tagline">Tactus Thesmophoria</div>
-
-      <div class="hero-status">
-        <span><strong>Dates</strong> Revealing Soon</span>
-        <span class="status-sep"></span>
-        <span><strong>Venue</strong> MMC, Chennai</span>
-        <span class="status-sep"></span>
-        <span><strong>Edition</strong> Next Chapter</span>
+        <p class="hero-tagline" id="heroTag">Tactus Thesmophoria</p>
       </div>
 
-      <a href="#glimpse" class="scroll-cue magnetic" id="scrollCue" aria-label="Scroll down to relive last year">
-        <span class="scroll-cue-ring"><span class="scroll-arrow"></span></span>
-        <span>Relive Last Year</span>
-      </a>
-    </section>
-
-    <!-- ============================================================
-         2. KINETIC MARQUEE TRANSITION
-    ============================================================ -->
-    <section class="marquee-section" aria-label="Festival marquee">
-      <div class="marquee-row" id="marqueeRow">
-        <div class="marquee-group">
-          <span>The Legacy Continues</span><span class="dot">✦</span>
-          <span class="outline">Coming Soon</span><span class="dot">✦</span>
-          <span>Relive The Magic</span><span class="dot">✦</span>
-          <span class="outline">Tactus Thesmophoria</span><span class="dot">✦</span>
-        </div>
-        <div class="marquee-group" aria-hidden="true">
-          <span>The Legacy Continues</span><span class="dot">✦</span>
-          <span class="outline">Coming Soon</span><span class="dot">✦</span>
-          <span>Relive The Magic</span><span class="dot">✦</span>
-          <span class="outline">Tactus Thesmophoria</span><span class="dot">✦</span>
-        </div>
+      <div class="hero-footer-bar" id="heroBar">
+        <span class="left">Madras Medical College · Est. 1835</span>
+        <a href="#glimpse" class="scroll-btn magnetic" aria-label="Scroll to Glimpse of Last Year">
+          <span class="scroll-btn-circle"><span class="chevron"></span></span>
+        </a>
+        <span class="right">Dates Revealing Soon</span>
       </div>
     </section>
 
     <!-- ============================================================
-         3. SCROLL-LINKED "GLIMPSE OF LAST YEAR" SHOWCASE
+         2. KINETIC MARQUEE BAND
     ============================================================ -->
-    <section class="gallery-section" id="glimpse">
-      <div class="gallery-header">
+    <section class="marquee-band" aria-label="Festival Marquee">
+      <div class="marquee-track" id="marqueeTrack">
+        <div class="marquee-set">
+          <span>The Legacy Continues</span><span class="diamond">◆</span>
+          <em>Coming Soon</em><span class="diamond">◆</span>
+          <span>Relive The Magic</span><span class="diamond">◆</span>
+          <em>Tactus Thesmophoria</em><span class="diamond">◆</span>
+        </div>
+        <div class="marquee-set" aria-hidden="true">
+          <span>The Legacy Continues</span><span class="diamond">◆</span>
+          <em>Coming Soon</em><span class="diamond">◆</span>
+          <span>Relive The Magic</span><span class="diamond">◆</span>
+          <em>Tactus Thesmophoria</em><span class="diamond">◆</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         3. EDITORIAL FILM-STRIP "GLIMPSE OF LAST YEAR"
+    ============================================================ -->
+    <section class="archive-section" id="glimpse">
+      <div class="archive-head">
         <div>
-          <div class="eyebrow">Archive · Last Edition</div>
-          <h2 class="section-heading">A Glimpse of <em>Last Year</em></h2>
+          <div class="kicker">Archive · Previous Edition</div>
+          <h2 class="display-title">A Glimpse of <em>Last Year</em></h2>
         </div>
-        <div class="gallery-hint">Scroll to explore →</div>
+        <div class="archive-sub">Scroll to explore</div>
       </div>
 
-      <div class="gallery-viewport" id="galleryViewport">
-        <div class="gallery-track" id="galleryTrack">
-          <article class="gallery-card wide" data-cursor="RELIVE">
-            <div class="gallery-img-wrap">
-              <img src="assets/team-stage.jpg" alt="Revivals organizing team on stage" class="gallery-img" />
-            </div>
-            <div class="gallery-caption">
-              <div class="gallery-tag">Main Stage</div>
-              <div class="gallery-title">The Heart Behind Revivals</div>
-            </div>
+      <div class="film-viewport">
+        <div class="film-track" id="filmTrack">
+          <article class="frame-card wide" data-cursor="RELIVE">
+            <div class="frame-box"><img src="assets/team-stage.jpg" alt="Revivals organizing team on main stage" class="frame-img" /></div>
+            <div class="frame-meta"><span class="frame-title">The Heart Behind Revivals</span><span class="frame-idx">01 / 10</span></div>
+            <div class="frame-cat">Main Stage</div>
           </article>
 
-          <article class="gallery-card tall" data-cursor="VIEW">
-            <div class="gallery-img-wrap">
-              <img src="assets/band-sparks.jpg" alt="Live band performing with pyrotechnics" class="gallery-img" />
-            </div>
-            <div class="gallery-caption">
-              <div class="gallery-tag">Pro Show Nights</div>
-              <div class="gallery-title">Sparks &amp; Strings</div>
-            </div>
+          <article class="frame-card tall" data-cursor="VIEW">
+            <div class="frame-box"><img src="assets/band-sparks.jpg" alt="Live band with pyrotechnics" class="frame-img" /></div>
+            <div class="frame-meta"><span class="frame-title">Sparks &amp; Strings</span><span class="frame-idx">02 / 10</span></div>
+            <div class="frame-cat">Pro Show Nights</div>
           </article>
 
-          <article class="gallery-card wide" data-cursor="RELIVE">
-            <div class="gallery-img-wrap">
-              <img src="assets/stage-production.jpg" alt="Main stage laser production" class="gallery-img" />
-            </div>
-            <div class="gallery-caption">
-              <div class="gallery-tag">Lights · Sound · Energy</div>
-              <div class="gallery-title">When the Arena Ignites</div>
-            </div>
+          <article class="frame-card wide" data-cursor="RELIVE">
+            <div class="frame-box"><img src="assets/stage-production.jpg" alt="Stage laser production" class="frame-img" /></div>
+            <div class="frame-meta"><span class="frame-title">When the Arena Ignites</span><span class="frame-idx">03 / 10</span></div>
+            <div class="frame-cat">Production</div>
           </article>
 
-          <article class="gallery-card tall" data-cursor="VIEW">
-            <div class="gallery-img-wrap">
-              <img src="assets/confetti-moment.jpg" alt="Confetti shower during dance performance" class="gallery-img" />
-            </div>
-            <div class="gallery-caption">
-              <div class="gallery-tag">Finale</div>
-              <div class="gallery-title">Caught in Confetti</div>
-            </div>
+          <article class="frame-card tall" data-cursor="VIEW">
+            <div class="frame-box"><img src="assets/confetti-moment.jpg" alt="Confetti shower during dance finale" class="frame-img" /></div>
+            <div class="frame-meta"><span class="frame-title">Caught in Confetti</span><span class="frame-idx">04 / 10</span></div>
+            <div class="frame-cat">Finale</div>
           </article>
 
-          <article class="gallery-card sq" data-cursor="RELIVE">
-            <div class="gallery-img-wrap">
-              <img src="assets/laser-blue.jpg" alt="Blue laser silhouette on stage" class="gallery-img" />
-            </div>
-            <div class="gallery-caption">
-              <div class="gallery-tag">Concert Pulse</div>
-              <div class="gallery-title">Electric Silhouettes</div>
-            </div>
+          <article class="frame-card sq" data-cursor="RELIVE">
+            <div class="frame-box"><img src="assets/laser-blue.jpg" alt="Blue laser silhouette on stage" class="frame-img" /></div>
+            <div class="frame-meta"><span class="frame-title">Electric Silhouettes</span><span class="frame-idx">05 / 10</span></div>
+            <div class="frame-cat">Concert Pulse</div>
           </article>
 
-          <article class="gallery-card wide" data-cursor="VIEW">
-            <div class="gallery-img-wrap">
-              <img src="assets/dance-panorama.jpg" alt="Synchronized dance ensemble panorama" class="gallery-img" />
-            </div>
-            <div class="gallery-caption">
-              <div class="gallery-tag">Choreo Showcase</div>
-              <div class="gallery-title">Rhythm in Motion</div>
-            </div>
+          <article class="frame-card wide" data-cursor="VIEW">
+            <div class="frame-box"><img src="assets/dance-panorama.jpg" alt="Synchronized dance ensemble" class="frame-img" /></div>
+            <div class="frame-meta"><span class="frame-title">Rhythm in Motion</span><span class="frame-idx">06 / 10</span></div>
+            <div class="frame-cat">Choreo Showcase</div>
           </article>
 
-          <article class="gallery-card tall" data-cursor="RELIVE">
-            <div class="gallery-img-wrap">
-              <img src="assets/dance-red.jpg" alt="Stage dance under crimson lights" class="gallery-img" />
-            </div>
-            <div class="gallery-caption">
-              <div class="gallery-tag">Cultural Fusion</div>
-              <div class="gallery-title">Crimson Reverie</div>
-            </div>
+          <article class="frame-card tall" data-cursor="RELIVE">
+            <div class="frame-box"><img src="assets/dance-red.jpg" alt="Stage dance under crimson lights" class="frame-img" /></div>
+            <div class="frame-meta"><span class="frame-title">Crimson Reverie</span><span class="frame-idx">07 / 10</span></div>
+            <div class="frame-cat">Cultural Fusion</div>
           </article>
 
-          <article class="gallery-card tall" data-cursor="VIEW">
-            <div class="gallery-img-wrap">
-              <img src="assets/dramatic-stage.jpg" alt="Dramatic red-lit theatrical performance" class="gallery-img" />
-            </div>
-            <div class="gallery-caption">
-              <div class="gallery-tag">Theatre &amp; Drama</div>
-              <div class="gallery-title">Spotlight Stories</div>
-            </div>
+          <article class="frame-card tall" data-cursor="VIEW">
+            <div class="frame-box"><img src="assets/dramatic-stage.jpg" alt="Dramatic red-lit theatrical scene" class="frame-img" /></div>
+            <div class="frame-meta"><span class="frame-title">Spotlight Stories</span><span class="frame-idx">08 / 10</span></div>
+            <div class="frame-cat">Theatre &amp; Drama</div>
           </article>
 
-          <article class="gallery-card sq" data-cursor="RELIVE">
-            <div class="gallery-img-wrap">
-              <img src="assets/group-arch.jpg" alt="Students under the Revivals arch" class="gallery-img" />
-            </div>
-            <div class="gallery-caption">
-              <div class="gallery-tag">Memories</div>
-              <div class="gallery-title">Under the Arch</div>
-            </div>
+          <article class="frame-card sq" data-cursor="RELIVE">
+            <div class="frame-box"><img src="assets/group-arch.jpg" alt="Students under the Revivals arch" class="frame-img" /></div>
+            <div class="frame-meta"><span class="frame-title">Under the Arch</span><span class="frame-idx">09 / 10</span></div>
+            <div class="frame-cat">Memories</div>
           </article>
 
-          <article class="gallery-card sq" data-cursor="VIEW">
-            <div class="gallery-img-wrap">
-              <img src="assets/hosts-bokeh.jpg" alt="Event hosts in front of stage bokeh" class="gallery-img" />
-            </div>
-            <div class="gallery-caption">
-              <div class="gallery-tag">Campus Crew</div>
-              <div class="gallery-title">Every Moment Counts</div>
-            </div>
+          <article class="frame-card sq" data-cursor="VIEW">
+            <div class="frame-box"><img src="assets/hosts-bokeh.jpg" alt="Hosts in front of bokeh stage lights" class="frame-img" /></div>
+            <div class="frame-meta"><span class="frame-title">Every Moment Counts</span><span class="frame-idx">10 / 10</span></div>
+            <div class="frame-cat">Campus Crew</div>
           </article>
         </div>
       </div>
     </section>
 
     <!-- ============================================================
-         4. PINNED NUMBERS & MEMORIES SECTION
+         4. PINNED MANIFESTO & ARCHITECTURAL STATS
     ============================================================ -->
-    <section class="memories-section" id="memories">
-      <div class="memories-inner">
+    <section class="memories" id="memories">
+      <img src="assets/logo-phoenix-gold.png" alt="" class="memories-watermark" aria-hidden="true" />
+      <div class="memories-wrap">
         <div>
-          <div class="eyebrow">The Manifesto</div>
-          <p class="manifesto" id="manifestoText">
-            Where ideas pop, talents flex, and every moment is a vibe.
-            Three back-to-back days of madness, music, and magic at India's second oldest medical college. Rising once again for 2027.
+          <div class="kicker">The Legacy</div>
+          <p class="manifesto-copy" id="manifesto">
+            Where ideas pop, talents rise, and every moment lingers. Three unforgettable days of music, culture, and magic at India's second oldest medical college. Rising once again for 2027.
           </p>
         </div>
 
-        <div class="stats-grid">
-          <div class="stat-card">
-            <div class="stat-value"><span class="count-num" data-target="192">0</span></div>
-            <div class="stat-label">Years of MMC Legacy</div>
+        <div class="stats-strip">
+          <div class="stat-item">
+            <div class="stat-num"><span class="count" data-target="192">0</span></div>
+            <div class="stat-lbl">Years of<br/>MMC Legacy</div>
           </div>
-          <div class="stat-card">
-            <div class="stat-value">#<span class="count-num" data-target="10">0</span></div>
-            <div class="stat-label">NIRF Medical Rank</div>
+          <div class="stat-item">
+            <div class="stat-num">#<span class="count" data-target="10">0</span></div>
+            <div class="stat-lbl">NIRF Medical<br/>Ranking</div>
           </div>
-          <div class="stat-card">
-            <div class="stat-value"><span class="count-num" data-target="3">0</span></div>
-            <div class="stat-label">Days of Culture &amp; Magic</div>
+          <div class="stat-item">
+            <div class="stat-num">0<span class="count" data-target="3">0</span></div>
+            <div class="stat-lbl">Days of<br/>Culture &amp; Music</div>
           </div>
-          <div class="stat-card">
-            <div class="stat-value"><span class="count-num" data-target="50">0</span>+</div>
-            <div class="stat-label">Stages &amp; Competitions</div>
+          <div class="stat-item">
+            <div class="stat-num"><span class="count" data-target="50">0</span>+</div>
+            <div class="stat-lbl">Stages &amp;<br/>Competitions</div>
           </div>
         </div>
       </div>
     </section>
 
     <!-- ============================================================
-         5. MINIMAL "STAY TUNED" TEASER FOOTER
+         5. MINIMAL "STAY TUNED" FOOTER
     ============================================================ -->
-    <footer class="footer-section" id="stay-tuned">
-      <div class="stay-card">
-        <img src="assets/logo-phoenix-mono.png" alt="Revivals Phoenix Crest" class="stay-logo" />
-        <div class="eyebrow">Next Chapter Loading</div>
-        <h2 class="stay-title">Stay <em>Tuned</em></h2>
-        <p class="stay-copy">
-          Dates, events, brochures, and pro-show reveals for <strong>Revivals 2027</strong> are dropping soon.
-          Follow our official Instagram to catch every teaser first.
+    <footer class="footer" id="stay-tuned">
+      <div class="invite-card">
+        <img src="assets/logo-phoenix-gold.png" alt="Revivals Phoenix Emblem" class="invite-logo" />
+        <div class="kicker">The Next Chapter</div>
+        <h2 class="invite-heading">Stay <em>Tuned</em></h2>
+        <p class="invite-text">
+          Dates, schedules, brochures, and pro-show reveals for <strong>Revivals 2027</strong> are on the way.
+          Follow our official Instagram to catch every announcement first.
         </p>
 
-        <div class="btn-row">
-          <a href="https://www.instagram.com/revivals25?igsh=dnczaXV4c2l0d2Iy" target="_blank" rel="noopener noreferrer" class="mag-btn mag-btn-primary magnetic">
-            Follow @revivals25
-            <span aria-hidden="true">↗</span>
+        <div class="cta-row">
+          <a href="https://www.instagram.com/revivals25?igsh=dnczaXV4c2l0d2Iy" target="_blank" rel="noopener noreferrer" class="btn btn-gold magnetic">
+            Follow @revivals25 <span aria-hidden="true">↗</span>
           </a>
-          <a href="#top" class="mag-btn mag-btn-ghost magnetic">
-            Back to Top
-            <span aria-hidden="true">↑</span>
+          <a href="#top" class="btn btn-outline magnetic">
+            Back to Top <span aria-hidden="true">↑</span>
           </a>
         </div>
       </div>
 
-      <div class="footer-meta">
-        <span><strong>Revivals 2027</strong> · Madras Medical College, Chennai</span>
-        <span><strong>revivals.in</strong> · Full website launching soon</span>
+      <div class="legal">
+        <span><strong>Revivals 2027</strong> · Madras Medical College</span>
+        <span><strong>revivals.in</strong> · Full website coming soon</span>
       </div>
     </footer>
   </main>
 
-  <!-- Lenis Smooth Scrolling + GSAP + ScrollTrigger -->
+  <!-- Lenis + GSAP + ScrollTrigger -->
   <script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.7/gsap.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.7/ScrollTrigger.min.js"></script>
@@ -1148,10 +1122,8 @@
   <script>
     gsap.registerPlugin(ScrollTrigger);
 
-    // ------------------------------------------------------------
-    // Smooth Inertia Scrolling (Lenis) synced with ScrollTrigger
-    // ------------------------------------------------------------
-    let scrollVelocity = 0;
+    // ---- Lenis Smooth Scrolling ----
+    let velocity = 0;
     const lenis = new Lenis({
       duration: 1.15,
       easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
@@ -1161,123 +1133,79 @@
 
     lenis.on('scroll', (e) => {
       ScrollTrigger.update();
-      scrollVelocity = e.velocity || 0;
+      velocity = e.velocity || 0;
     });
-
-    gsap.ticker.add((time) => {
-      lenis.raf(time * 1000);
-    });
+    gsap.ticker.add((time) => lenis.raf(time * 1000));
     gsap.ticker.lagSmoothing(0);
 
-    // Smooth anchor jumps via Lenis
-    document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
-      anchor.addEventListener('click', (e) => {
-        const id = anchor.getAttribute('href');
-        if (id && id.length > 1) {
-          const target = document.querySelector(id);
-          if (target) {
+    document.querySelectorAll('a[href^="#"]').forEach((link) => {
+      link.addEventListener('click', (e) => {
+        const href = link.getAttribute('href');
+        if (href && href.length > 1) {
+          const el = document.querySelector(href);
+          if (el) {
             e.preventDefault();
-            lenis.scrollTo(target, { duration: 1.2 });
+            lenis.scrollTo(el, { duration: 1.2 });
           }
         }
       });
     });
 
-    // ------------------------------------------------------------
-    // Fixed Glowing Scroll-Progress Bar + Ambient Gradient Drift
-    // ------------------------------------------------------------
-    gsap.to('#progressBar', {
+    // ---- Scroll Progress + Ambient Glow Drift ----
+    gsap.to('#progressFill', {
       scaleX: 1,
       ease: 'none',
-      scrollTrigger: {
-        trigger: document.body,
-        start: 'top top',
-        end: 'bottom bottom',
-        scrub: 0.15
-      }
+      scrollTrigger: { trigger: document.body, start: 'top top', end: 'bottom bottom', scrub: 0.15 }
+    });
+    gsap.to('#glowGold', {
+      yPercent: 26, xPercent: 10, ease: 'none',
+      scrollTrigger: { trigger: document.body, start: 'top top', end: 'bottom bottom', scrub: 1.4 }
+    });
+    gsap.to('#glowEmber', {
+      yPercent: -24, xPercent: -14, ease: 'none',
+      scrollTrigger: { trigger: document.body, start: 'top top', end: 'bottom bottom', scrub: 1.4 }
+    });
+    gsap.to('#glowDeep', {
+      yPercent: -18, xPercent: 18, ease: 'none',
+      scrollTrigger: { trigger: document.body, start: 'top top', end: 'bottom bottom', scrub: 1.4 }
     });
 
-    gsap.to('#orb1', {
-      xPercent: 28,
-      yPercent: 22,
-      ease: 'none',
-      scrollTrigger: { trigger: document.body, start: 'top top', end: 'bottom bottom', scrub: 1.5 }
-    });
-    gsap.to('#orb2', {
-      xPercent: -24,
-      yPercent: -28,
-      ease: 'none',
-      scrollTrigger: { trigger: document.body, start: 'top top', end: 'bottom bottom', scrub: 1.5 }
-    });
-    gsap.to('#orb3', {
-      xPercent: 18,
-      yPercent: -20,
-      scale: 1.2,
-      ease: 'none',
-      scrollTrigger: { trigger: document.body, start: 'top top', end: 'bottom bottom', scrub: 1.5 }
-    });
+    // ---- 1. Hero Entrance & Parallax ----
+    gsap.timeline({ defaults: { ease: 'power3.out' } })
+      .to('#emblemStage', { opacity: 1, scale: 1, duration: 1.0 })
+      .to('#heroBadge', { opacity: 1, y: 0, duration: 0.65 }, '-=0.65')
+      .to('#heroWord', { y: '0%', opacity: 1, duration: 1.0, ease: 'power4.out' }, '-=0.5')
+      .to('#heroYearLine', { y: '0%', opacity: 1, duration: 0.85, ease: 'power4.out' }, '-=0.65')
+      .to('#heroTag', { opacity: 1, y: 0, duration: 0.65 }, '-=0.55')
+      .to('#heroBar', { opacity: 1, duration: 0.7 }, '-=0.45');
 
-    // ------------------------------------------------------------
-    // 1. Hero Entrance & Slow Parallax
-    // ------------------------------------------------------------
-    const heroTl = gsap.timeline({ defaults: { ease: 'power3.out' } });
-    heroTl
-      .to('.hero-emblem', { opacity: 1, scale: 1, duration: 0.9 })
-      .to('.hero-badge', { opacity: 1, y: 0, duration: 0.65 }, '-=0.55')
-      .to('.hero-kicker', { opacity: 1, y: 0, duration: 0.65 }, '-=0.5')
-      .to('.hero-word', { y: '0%', opacity: 1, duration: 0.95, stagger: 0.14, ease: 'power4.out' }, '-=0.45')
-      .to('.hero-tagline', { opacity: 1, y: 0, duration: 0.7 }, '-=0.55')
-      .to('.hero-status', { opacity: 1, y: 0, duration: 0.65 }, '-=0.48')
-      .to('.scroll-cue', { opacity: 1, duration: 0.6 }, '-=0.35');
-
-    gsap.to('#heroBgMain', {
-      yPercent: 18,
-      scale: 1.14,
-      ease: 'none',
-      scrollTrigger: { trigger: '#hero', start: 'top top', end: 'bottom top', scrub: true }
-    });
-    gsap.to('#heroFloat1', {
-      yPercent: -26,
-      rotation: -12,
-      ease: 'none',
-      scrollTrigger: { trigger: '#hero', start: 'top top', end: 'bottom top', scrub: true }
-    });
-    gsap.to('#heroFloat2', {
-      yPercent: -34,
-      rotation: 12,
-      ease: 'none',
+    gsap.to('#heroParallax', {
+      yPercent: 18, scale: 1.14, ease: 'none',
       scrollTrigger: { trigger: '#hero', start: 'top top', end: 'bottom top', scrub: true }
     });
 
-    // ------------------------------------------------------------
-    // 2. Kinetic Marquee (responds to scroll velocity & direction)
-    // ------------------------------------------------------------
-    const marqueeRow = document.getElementById('marqueeRow');
-    let marqueeX = 0;
-    let marqueeDir = -1;
+    // ---- 2. Kinetic Marquee (Scroll Velocity & Direction) ----
+    const mTrack = document.getElementById('marqueeTrack');
+    let mx = 0, dir = -1;
     gsap.ticker.add(() => {
-      const halfWidth = marqueeRow.scrollWidth / 2;
-      if (Math.abs(scrollVelocity) > 0.25) {
-        marqueeDir = scrollVelocity > 0 ? -1 : 1;
-      }
-      const speed = 0.85 + Math.min(Math.abs(scrollVelocity) * 0.28, 7.5);
-      marqueeX += speed * marqueeDir;
-      if (marqueeX <= -halfWidth) marqueeX += halfWidth;
-      if (marqueeX > 0) marqueeX -= halfWidth;
-      marqueeRow.style.transform = `translate3d(${marqueeX}px, 0, 0)`;
-      scrollVelocity *= 0.92;
+      const half = mTrack.scrollWidth / 2;
+      if (Math.abs(velocity) > 0.25) dir = velocity > 0 ? -1 : 1;
+      const spd = 0.72 + Math.min(Math.abs(velocity) * 0.26, 7);
+      mx += spd * dir;
+      if (mx <= -half) mx += half;
+      if (mx > 0) mx -= half;
+      mTrack.style.transform = `translate3d(${mx}px, 0, 0)`;
+      velocity *= 0.92;
     });
 
-    // ------------------------------------------------------------
-    // 3. Horizontal Scroll-Linked Gallery (desktop pinned, mobile swipe)
-    // ------------------------------------------------------------
+    // ---- 3. Horizontal Film-Strip Gallery ----
     const mm = gsap.matchMedia();
     mm.add('(min-width: 901px)', () => {
-      const track = document.getElementById('galleryTrack');
-      const getScrollAmount = () => -(track.scrollWidth - window.innerWidth + 80);
+      const track = document.getElementById('filmTrack');
+      const amount = () => -(track.scrollWidth - window.innerWidth + 80);
 
-      const horizTween = gsap.to(track, {
-        x: getScrollAmount,
+      const hTween = gsap.to(track, {
+        x: amount,
         ease: 'none',
         scrollTrigger: {
           trigger: '#glimpse',
@@ -1289,8 +1217,7 @@
         }
       });
 
-      // Subtle inner parallax shift for each image frame
-      gsap.utils.toArray('.gallery-img').forEach((img) => {
+      gsap.utils.toArray('.frame-img').forEach((img) => {
         gsap.fromTo(
           img,
           { xPercent: -6 },
@@ -1298,8 +1225,8 @@
             xPercent: 6,
             ease: 'none',
             scrollTrigger: {
-              trigger: img.closest('.gallery-card'),
-              containerAnimation: horizTween,
+              trigger: img.closest('.frame-card'),
+              containerAnimation: hTween,
               start: 'left right',
               end: 'right left',
               scrub: true
@@ -1309,27 +1236,15 @@
       });
     });
 
-    // ------------------------------------------------------------
-    // 4. Manifesto Word-by-Word Scroll Reveal + Pinned Count-Up Stats
-    // ------------------------------------------------------------
-    const manifestoEl = document.getElementById('manifestoText');
-    const accentWords = new Set(['magic', 'madness,', 'music,', '2027.']);
-    const crimsonWords = new Set(['vibe.', 'rising']);
-    const rawWords = manifestoEl.textContent.trim().split(/\s+/);
-    manifestoEl.innerHTML = rawWords
-      .map((w) => {
-        let cls = 'word';
-        if (accentWords.has(w.toLowerCase())) cls += ' accent';
-        if (crimsonWords.has(w.toLowerCase())) cls += ' crimson';
-        return `<span class="${cls}">${w}</span>`;
-      })
+    // ---- 4. Word-by-Word Manifesto + Once-Only Count-Up Stats ----
+    const manEl = document.getElementById('manifesto');
+    const goldWords = new Set(['magic', 'music,', '2027.', 'unforgettable']);
+    manEl.innerHTML = manEl.textContent.trim().split(/\s+/)
+      .map((w) => `<span class="w${goldWords.has(w.toLowerCase()) ? ' g' : ''}">${w}</span>`)
       .join(' ');
+    const wEls = manEl.querySelectorAll('.w');
 
-    const wordEls = manifestoEl.querySelectorAll('.word');
-    const countEls = document.querySelectorAll('.count-num');
-
-    // Count-up stats trigger once cleanly on entry (never reset back to 0 on scroll up)
-    countEls.forEach((el) => {
+    document.querySelectorAll('.count').forEach((el) => {
       const target = Number(el.dataset.target);
       const obj = { val: 0 };
       ScrollTrigger.create({
@@ -1339,7 +1254,7 @@
         onEnter: () => {
           gsap.to(obj, {
             val: target,
-            duration: 1.35,
+            duration: 1.4,
             ease: 'power2.out',
             onUpdate: () => { el.textContent = Math.round(obj.val); }
           });
@@ -1348,22 +1263,24 @@
     });
 
     mm.add('(min-width: 901px)', () => {
-      const tl = gsap.timeline({
+      gsap.to(wEls, {
+        opacity: 1,
+        stagger: 0.055,
+        ease: 'none',
         scrollTrigger: {
           trigger: '#memories',
           start: 'top top',
-          end: '+=90%',
+          end: '+=85%',
           pin: true,
           scrub: 0.4
         }
       });
-      tl.to(wordEls, { opacity: 1, stagger: 0.06, duration: 1, ease: 'none' }, 0);
     });
-
     mm.add('(max-width: 900px)', () => {
-      gsap.to(wordEls, {
+      gsap.to(wEls, {
         opacity: 1,
         stagger: 0.05,
+        ease: 'none',
         scrollTrigger: {
           trigger: '#memories',
           start: 'top 80%',
@@ -1373,52 +1290,50 @@
       });
     });
 
-    // ------------------------------------------------------------
-    // Custom Magnetic Cursor (Pointer-fine desktop only)
-    // ------------------------------------------------------------
+    // ---- Custom Magnetic Cursor (Desktop Fine Pointer) ----
     if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
-      document.body.classList.add('has-custom-cursor');
-      const dot = document.getElementById('cursorDot');
-      const pill = document.getElementById('cursorPill');
-      const label = document.getElementById('cursorLabel');
-      let mx = -100, my = -100, px = -100, py = -100;
+      document.body.classList.add('has-cursor');
+      const dot = document.getElementById('cDot');
+      const ring = document.getElementById('cRing');
+      const label = document.getElementById('cLabel');
+      let cx = -100, cy = -100, rx = -100, ry = -100;
 
       window.addEventListener('mousemove', (e) => {
-        mx = e.clientX;
-        my = e.clientY;
+        cx = e.clientX; cy = e.clientY;
         dot.style.opacity = '1';
-        pill.style.opacity = '1';
-        dot.style.transform = `translate3d(${mx}px, ${my}px, 0) translate(-50%, -50%)`;
+        ring.style.opacity = '1';
+        dot.style.transform = `translate3d(${cx}px, ${cy}px, 0) translate(-50%, -50%)`;
       }, { passive: true });
 
       gsap.ticker.add(() => {
-        px += (mx - px) * 0.16;
-        py += (my - py) * 0.16;
-        pill.style.transform = `translate3d(${px}px, ${py}px, 0) translate(-50%, -50%)`;
+        rx += (cx - rx) * 0.15;
+        ry += (cy - ry) * 0.15;
+        ring.style.transform = `translate3d(${rx}px, ${ry}px, 0) translate(-50%, -50%)`;
       });
 
       document.querySelectorAll('[data-cursor]').forEach((el) => {
         el.addEventListener('mouseenter', () => {
           label.textContent = el.dataset.cursor;
-          pill.classList.add('active');
+          ring.classList.add('is-active');
           dot.style.opacity = '0';
         });
         el.addEventListener('mouseleave', () => {
-          pill.classList.remove('active');
+          ring.classList.remove('is-active');
           dot.style.opacity = '1';
         });
       });
 
-      // Magnetic buttons / scroll cue
       document.querySelectorAll('.magnetic').forEach((btn) => {
         btn.addEventListener('mousemove', (e) => {
-          const rect = btn.getBoundingClientRect();
-          const x = (e.clientX - rect.left - rect.width / 2) * 0.24;
-          const y = (e.clientY - rect.top - rect.height / 2) * 0.24;
-          gsap.to(btn, { x, y, duration: 0.3, ease: 'power2.out' });
+          const r = btn.getBoundingClientRect();
+          gsap.to(btn, {
+            x: (e.clientX - r.left - r.width / 2) * 0.22,
+            y: (e.clientY - r.top - r.height / 2) * 0.22,
+            duration: 0.3, ease: 'power2.out'
+          });
         });
         btn.addEventListener('mouseleave', () => {
-          gsap.to(btn, { x: 0, y: 0, duration: 0.45, ease: 'elastic.out(1, 0.4)' });
+          gsap.to(btn, { x: 0, y: 0, duration: 0.5, ease: 'elastic.out(1, 0.42)' });
         });
       });
     }
